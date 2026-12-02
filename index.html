@@ -530,6 +530,60 @@ header .brand .sw.g .nl.burn{animation-name:burnoutg!important}
 .rchip{position:absolute;width:60px;height:60px;opacity:0;filter:drop-shadow(0 8px 12px rgba(0,0,0,.55));animation:rcfall var(--d) cubic-bezier(.25,.6,.35,1) var(--dl) forwards}
 @media (prefers-reduced-motion:reduce){.rchip{animation:none;opacity:var(--op)}}
 
+/* contra cada um: detalhe por noite */
+.rk-wait{margin-top:12px;padding:10px 12px;border-radius:12px;background:rgba(0,0,0,.18);border:1px dashed rgba(255,255,255,.12)}
+.rk-wait-h{font:700 11px Inter;letter-spacing:.08em;text-transform:uppercase;color:#9fb8a8;margin-bottom:8px}
+.rk-w{display:inline-flex;align-items:center;gap:6px;margin:0 10px 6px 0;font-size:13px;color:#cfe0d6;cursor:pointer}.rk-w b{color:#8a867b;font-weight:700}
+.h2h[data-h2h]{cursor:pointer}.h2hcar{color:#8a867b;font-size:18px;margin-left:4px;transition:transform .2s}.h2h.open .h2hcar{transform:rotate(90deg)}
+.h2hdet{margin:2px 0 10px;padding:10px 12px;border-radius:12px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.06);animation:fadein .25s ease}
+.h2hsum{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12.5px;color:#cfe0d6;margin-bottom:8px}
+.h2ht{width:100%;font-size:13px}.h2ht th{font:700 10.5px Inter;letter-spacing:.06em;text-transform:uppercase;color:#8a867b;text-align:left;padding:4px 4px}
+.h2ht td{padding:6px 4px;border-top:1px solid rgba(255,255,255,.06);white-space:nowrap}.h2hb{font-size:11px;font-weight:700;white-space:nowrap}
+.h2hgo{margin-top:8px;border:0;background:none;color:#d9b25a;font:700 12.5px Inter;cursor:pointer;padding:4px 0}
+
+
+/* ===== navegação lateral (teste): body.sidenav troca a barra de baixo por um menu que abre pela esquerda ===== */
+#navBtn{display:none}
+body.sidenav #navBtn{display:flex;position:fixed;top:calc(env(safe-area-inset-top) + 6px);left:10px;z-index:41;width:40px;height:40px;border-radius:12px;border:1px solid rgba(217,178,90,.3);
+  background:rgba(10,30,22,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.4)}
+#navBtn i{position:absolute;left:11px;right:11px;height:2px;border-radius:2px;background:#e9c46a;transition:transform .25s,opacity .2s,top .25s}
+#navBtn i:nth-child(1){top:13px}#navBtn i:nth-child(2){top:19px}#navBtn i:nth-child(3){top:25px}
+body.navopen #navBtn i:nth-child(1){top:19px;transform:rotate(45deg)}body.navopen #navBtn i:nth-child(2){opacity:0}body.navopen #navBtn i:nth-child(3){top:19px;transform:rotate(-45deg)}
+#navScrim{display:none}
+body.sidenav #navScrim{display:block;position:fixed;inset:0;z-index:39;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .25s}
+body.sidenav.navopen #navScrim{opacity:1;pointer-events:auto}
+body.sidenav nav.appnav{left:0!important;top:0!important;bottom:0!important;right:auto!important;transform:translateX(-105%)!important;width:min(272px,80vw)!important;
+  border-radius:0 24px 24px 0!important;flex-direction:column!important;justify-content:flex-start!important;align-items:stretch!important;gap:6px!important;
+  padding:calc(env(safe-area-inset-top) + 66px) 12px calc(env(safe-area-inset-bottom) + 20px)!important;transition:transform .3s cubic-bezier(.2,.8,.2,1)!important;z-index:40!important;
+  background:linear-gradient(180deg,#123a2a,#0b231a)!important;box-shadow:12px 0 40px rgba(0,0,0,.55)!important;border:0!important;border-right:1px solid rgba(217,178,90,.25)!important}
+body.sidenav.navopen nav.appnav{transform:none!important}
+body.sidenav nav.appnav::before{content:"POKER SEMANAL";position:absolute;top:calc(env(safe-area-inset-top) + 16px);left:62px;font:900 15px Inter;letter-spacing:2px;color:#f6efdc}
+body.sidenav nav.appnav button{flex:0 0 auto!important;flex-direction:row!important;justify-content:flex-start!important;gap:14px!important;padding:13px 14px!important;
+  font:700 15px Inter!important;border-radius:14px!important;width:100%!important;min-width:0!important}
+body.sidenav nav.appnav button svg{width:22px!important;height:22px!important;flex:0 0 22px}
+body.sidenav nav.appnav button.on{background:linear-gradient(180deg,#e9c46a,#c9a24a)!important;color:#1d1a10!important}
+body.sidenav #navInk{display:none!important}
+body.sidenav{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+body.sidenav #fab{bottom:calc(22px + env(safe-area-inset-bottom))}
+@media (min-width:1100px){body.sidenav{padding-left:272px}body.sidenav nav.appnav{transform:none!important}body.sidenav #navBtn,body.sidenav #navScrim{display:none}}
+header #sub,header .tag-t{display:none!important}
+.quitbtn{display:block;margin:-4px auto 12px;border:1px solid rgba(217,178,90,.3);background:rgba(0,0,0,.22);color:#e9c46a;border-radius:999px;padding:8px 14px;font:700 12.5px Inter;cursor:pointer}
+.quitbtn.arm{background:#e9c46a;color:#1d1a10}.quitbtn:disabled{opacity:.6}
+/* ===== aba Regras ===== */
+.rg h2{margin-bottom:6px}
+.rg-ch{border-top:1px solid rgba(255,255,255,.08);padding:2px 0}
+.rg-ch summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:12px 26px 12px 0;position:relative}
+.rg-ch summary::-webkit-details-marker{display:none}
+.rg-ch summary::after{content:"›";position:absolute;right:4px;top:50%;transform:translateY(-50%) rotate(90deg);color:#8a867b;font-size:20px;transition:transform .2s}
+.rg-ch:not([open]) summary::after{transform:translateY(-50%) rotate(0)}
+.rg-n{font:800 10.5px Inter;letter-spacing:.14em;color:var(--gold)}
+.rg-t{font:700 14px Inter;color:#f6efdc;letter-spacing:.02em}
+.rg-b{padding:0 0 10px}
+.rg-art{margin:10px 0 0;line-height:1.55;font-size:14px;color:#e8efe9}
+.rg-art b{color:#f1cd72}
+.rg-par{margin:6px 0 0 14px;line-height:1.5;font-size:13.5px;color:#cfe0d6}
+.rg-par b{color:#e9dcae}
+.rg-inc{margin:4px 0 0 28px;line-height:1.45;font-size:13.5px;color:#cfe0d6}
 /* ===== aba Mãos ===== */
 .rng-pos{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:2px 0 12px;padding-bottom:2px}
 .rng-pos button{flex:0 0 auto;border:1px solid rgba(217,178,90,.25);background:rgba(0,0,0,.2);color:#cfe0d6;border-radius:999px;padding:7px 12px;font:800 12px Inter;cursor:pointer}
@@ -659,18 +713,19 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
 </header>
 <div class="banner hidden" id="banner"><div id="bannerText"></div></div>
 <div id="miniBar"><span class="mb-chips"></span><b>POKER <span>SEMANAL</span></b></div>
+<button id="navBtn" aria-label="Menu"><i></i><i></i><i></i></button><div id="navScrim"></div>
 <nav class="inked appnav"><span id="navInk"></span>
   <button data-tab="ranking" class="on"><svg viewBox="0 0 24 24"><path d="M7 21h10M12 17v4M6 4h12v4a6 6 0 0 1-12 0V4Z M6 6H3v1a4 4 0 0 0 4 4M18 6h3v1a4 4 0 0 1-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ranking</span></button>
   <button data-tab="tabela"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Estatísticas</span></button>
   <button data-tab="sessoes"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="11" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 6.5v0M15 7l4 1.2-3.2 11.6-6.3-1.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 8.5c1 1.3 2.2 2 2.2 3.2a1.6 1.6 0 0 1-2.2 1.4 1.6 1.6 0 0 1-2.2-1.4c0-1.2 1.2-1.9 2.2-3.2Z" fill="currentColor"/></svg><span>Jogos</span></button>
   <button data-tab="maos"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="3" width="7" height="7" rx="1.5" fill="currentColor" opacity=".55"/><rect x="3" y="14" width="7" height="7" rx="1.5" fill="currentColor" opacity=".55"/><rect x="14" y="14" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Mãos</span></button>
+  <button data-tab="regras"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 6a3 3 0 0 0 6 0L7 7zM17 7l-3 6a3 3 0 0 0 6 0l-3-6zM8 21h8"/></svg><span>Regras</span></button>
 </nav>
 <button id="fab" aria-label="Registrar novo jogo">+</button>
 <main>
   <section id="tab-ranking">
     <div class="card"><h2>Visão geral</h2><div class="tiles" id="tiles"></div></div>
     <div class="card"><h2 id="rankTitle">Ranking geral</h2><div class="seasons" id="seasons"></div><div id="champ"></div><p class="muted" id="rankSub" style="margin:-2px 0 4px"></p><div id="rankTable"></div></div>
-    <div class="card"><h2>Recordes de uma noite</h2><div id="records"></div></div>
   </section>
 
   <section id="tab-tabela" class="hidden">
@@ -678,6 +733,7 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
       <button data-st="tab" class="on"><span>▦</span>Tabela</button>
       <button data-st="graf"><span>📈</span>Gráfico</button>
       <button data-st="freq"><span>📅</span>Frequência</button>
+      <button data-st="rec"><span>🏆</span>Recordes</button>
     </div>
     <div class="stpane" data-pane="tab">
     <div class="board">
@@ -699,6 +755,9 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
     <div class="stpane hidden" data-pane="freq">
     <div class="card"><h2>Frequência na mesa</h2><div class="scroll" id="freqTable"></div></div>
     <div class="card"><h2>Presença por jogo</h2><div class="scroll" id="freqGrid"></div></div>
+    </div>
+    <div class="stpane hidden" data-pane="rec">
+    <div class="card"><h2>Recordes de uma noite</h2><div id="records"></div></div>
     </div>
   </section>
 
@@ -722,14 +781,108 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
       <p class="muted" style="margin:0">Se alguém já <b>aumentou</b>, jogue bem mais fechado que a tabela (pares médios+, AQ+, AJs+, KQs). Se a mesa paga muito, aposte mais grande (3–4× o big blind) e diminua os blefes. Se todo mundo dá limp, aumente com a tabela da sua posição e um pouco mais forte.</p>
     </div>
   </section>
+  <section id="tab-regras" class="hidden">
+    <div class="card rg"><h2>Regulamento da Mesa Semanal de Poker</h2>
+      <p class="muted" style="margin:-2px 0 12px">31 artigos em 7 capítulos · versão de 02/12/2026</p>
+<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO I</span><span class="rg-t">DAS DISPOSIÇÕES GERAIS</span></summary><div class="rg-b">
+<p class="rg-art"><b>Art. 1º</b> O presente Regulamento disciplina a realização das partidas de Texas Hold'em da Mesa Semanal de Poker ("Mesa"), bem como os direitos e deveres de seus participantes.</p>
+<p class="rg-art"><b>Art. 2º</b> São membros da Mesa os jogadores que a frequentam com habitualidade, cuja relação será mantida no sítio eletrônico oficial da Mesa ("Site").</p>
+<p class="rg-art"><b>Art. 3º</b> A partida somente será realizada se contar com, no mínimo, 4 (quatro) jogadores.</p>
+</div></details>
+<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO II</span><span class="rg-t">DO BUY-IN, DAS FICHAS E DA RECOMPRA</span></summary><div class="rg-b">
+<p class="rg-art"><b>Art. 4º</b> Cada buy-in corresponde a 500 (quinhentas) fichas, cujo valor em moeda corrente será fixado, antes do início da partida, em R$ 25,00 (vinte e cinco reais) ou R$ 50,00 (cinquenta reais), vedada a adoção de valor diverso.</p>
+<p class="rg-art"><b>Art. 5º</b> As fichas terão os valores nominais de 5 (cinco), 10 (dez), 25 (vinte e cinco), 50 (cinquenta) e 100 (cem), nas cores vermelha, azul, verde, azul-clara e preta, respectivamente.</p>
+<p class="rg-par"><b>§ 1º</b> Cada buy-in será composto por 10 (dez) fichas de 5, 10 (dez) fichas de 10, 6 (seis) fichas de 25 e 4 (quatro) fichas de 50, totalizando 500 (quinhentas) fichas.</p>
+<p class="rg-par"><b>§ 2º</b> A ficha de 100 (cem) não integra o buy-in, sendo introduzida no decorrer da partida, mediante troca, quando houver jogadores com grande quantidade de fichas.</p>
+<p class="rg-art"><b>Art. 6º</b> O jogador cujas fichas se esgotarem poderá retornar à mesa mediante a aquisição de novos buy-ins (recompra), no máximo de 2 (dois) por recompra, inexistindo limite quanto ao número de recompras por partida.</p>
+<p class="rg-par"><b>§ 1º</b> Distribuídas cartas pelo dealer a jogador que tenha esgotado suas fichas e ainda não haja efetuado a recompra, é-lhe facultado conhecer suas cartas e, antes de sua primeira ação na mão, optar entre:</p>
+<p class="rg-inc">I – efetuar a recompra e disputar a mão normalmente; ou</p>
+<p class="rg-inc">II – devolver as cartas, hipótese em que a mão será considerada desistida (fold), sem qualquer ônus.</p>
+<p class="rg-par"><b>§ 2º</b> É vedada a aquisição de novo buy-in por jogador que não tenha esgotado suas fichas (add-on).</p>
+<p class="rg-art"><b>Art. 7º</b> As fichas deverão permanecer à vista sobre a mesa, sendo vedado retirá-las da vista de todos os presentes.</p>
+</div></details>
+<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO III</span><span class="rg-t">DA ESTRUTURA DO JOGO</span></summary><div class="rg-b">
+<p class="rg-art"><b>Art. 8º</b> Adota-se a modalidade Texas Hold'em No Limit, em formato de cash game.</p>
+<p class="rg-par"><b>Parágrafo único.</b> Presentes, no mínimo, 9 (nove) jogadores, faculta-se a realização de partida em formato de torneio, mediante deliberação da maioria dos participantes da mesa, não sendo sua adoção obrigatória e observados os valores de buy-in previstos no art. 4º.</p>
+<p class="rg-art"><b>Art. 9º</b> Os blinds serão de 5 (cinco) fichas, o small blind, e de 10 (dez) fichas, o big blind.</p>
+<p class="rg-par"><b>§ 1º</b> Quando a soma dos buy-ins adquiridos por todos os jogadores da mesa, computados os iniciais e as recompras, superar a proporção de 2 (dois) buy-ins por jogador, equivalente a mais de 12 (doze) buy-ins no total em mesa de 6 (seis) jogadores, será facultada a majoração dos blinds, mediante deliberação da maioria dos jogadores presentes, a fim de compensar a inflação de fichas na mesa.</p>
+<p class="rg-par"><b>§ 2º</b> Os blinds poderão ser aumentados até, no máximo, o triplo dos valores previstos no caput, ou seja, até 15 (quinze) fichas de small blind e 30 (trinta) fichas de big blind.</p>
+<p class="rg-art"><b>Art. 10.</b> Não haverá dealer fixo, cabendo a distribuição das cartas ao jogador que detiver o botão, o qual circulará em sentido horário a cada mão.</p>
+<p class="rg-par"><b>§ 1º</b> Compete ao dealer embaralhar as cartas, sendo o corte facultativo e, caso realizado, feito pelo jogador à sua direita, a quem compete decidir se haverá corte.</p>
+<p class="rg-par"><b>§ 2º</b> O dealer distribuirá as cartas uma a uma, em sentido horário, iniciando pelo jogador do small blind e terminando em si próprio, repetindo o procedimento até que cada jogador receba 2 (duas) cartas.</p>
+<p class="rg-par"><b>§ 3º</b> Concluída a distribuição e encerradas as respectivas rodadas de apostas, o dealer observará a seguinte sequência:</p>
+<p class="rg-inc">I – queima de uma carta;</p>
+<p class="rg-inc">II – abertura do flop, composto de 3 (três) cartas;</p>
+<p class="rg-inc">III – queima de uma carta;</p>
+<p class="rg-inc">IV – abertura do turn;</p>
+<p class="rg-inc">V – queima de uma carta;</p>
+<p class="rg-inc">VI – abertura do river.</p>
+<p class="rg-art"><b>Art. 11.</b> Considera-se nula a mão (misdeal) quando houver exposição de carta durante a distribuição ou entrega de número incorreto de cartas, hipótese em que será redistribuída.</p>
+<p class="rg-par"><b>§ 1º</b> Caso o dealer, por falha sua, exponha indevidamente carta que altere o curso da mão ou enseje sua anulação, e reste prejudicado jogador cuja mão apresentava razoável expectativa de ganho, o dealer ficará obrigado a indenizar o(s) jogador(es) prejudicado(s).</p>
+<p class="rg-par"><b>§ 2º</b> A existência da expectativa de ganho e o valor da indenização serão aferidos, no ato, pela maioria dos jogadores não envolvidos na mão, não podendo a indenização ser inferior a 10 (dez) nem superior a 50 (cinquenta) fichas.</p>
+<p class="rg-art"><b>Art. 12.</b> A partida não terá horário predeterminado para seu encerramento, o qual se dará por deliberação da maioria dos jogadores presentes.</p>
+<p class="rg-par"><b>Parágrafo único.</b> O encerramento será precedido do anúncio da última volta, assegurando-se a todos os jogadores ao menos uma mão no botão.</p>
+<p class="rg-art"><b>Art. 13.</b> É vedado ao jogador deixar a partida antes de seu encerramento, realizando seus ganhos (cash out), e permanecer no local em que ela se realiza.</p>
+<p class="rg-par"><b>§ 1º</b> O jogador que desejar ou necessitar ir embora poderá deixar a partida a qualquer tempo, procedendo à contagem imediata de suas fichas, cujo resultado será considerado definitivo.</p>
+<p class="rg-par"><b>§ 2º</b> O jogador que se retirar na forma do § 1º não poderá retornar à mesma partida.</p>
+</div></details>
+<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO IV</span><span class="rg-t">DA CONDUTA NA MESA</span></summary><div class="rg-b">
+<p class="rg-art"><b>Art. 14.</b> Cada jogador deverá agir exclusivamente em sua vez.</p>
+<p class="rg-par"><b>§ 1º</b> A ação fora de vez sujeitará o infrator a fold compulsório da mão, sem qualquer sanção pecuniária.</p>
+<p class="rg-par"><b>§ 2º</b> Estando ausente da mesa, quando chegada sua vez de agir, o jogador que participe da mão, considerar-se-á por ele efetuada a passagem (check) automática ou, havendo aposta a pagar, a desistência (fold).</p>
+<p class="rg-par"><b>§ 3º</b> Excetua-se do disposto no § 2º a ausência para ida ao banheiro, hipótese em que a mão aguardará o retorno do jogador.</p>
+<p class="rg-art"><b>Art. 15.</b> A declaração verbal vincula o declarante, produzindo as expressões "pago", "aumento para X" e "all-in" seus efeitos tal como enunciadas.</p>
+<p class="rg-art"><b>Art. 16.</b> É vedada a aposta fracionada (string bet), devendo o aumento ser anunciado ou realizado em movimento único, sob pena de ser considerado mero pagamento (call).</p>
+<p class="rg-par"><b>Parágrafo único.</b> A colocação silenciosa de ficha única de valor superior à aposta vigente equivale a pagamento (call).</p>
+<p class="rg-art"><b>Art. 17.</b> O jogador que se declarar vencedor da mão e deixar de exibir suas cartas não fará jus ao pote, que caberá à melhor mão exibida, e ficará sujeito a multa equivalente a 30% (trinta por cento) do valor do pote, a ser paga ao jogador que vencer o pote.</p>
+<p class="rg-par"><b>Parágrafo único.</b> As cartas prevalecem sobre a declaração, sendo a mão julgada pelo que as cartas efetivamente formarem.</p>
+<p class="rg-art"><b>Art. 18.</b> São vedados, no curso da mão:</p>
+<p class="rg-inc">I – comentários acerca da mão de jogador ainda ativo;</p>
+<p class="rg-inc">II – a exibição de cartas a outro jogador;</p>
+<p class="rg-inc">III – o uso de aparelho celular para consulta relativa ao jogo.</p>
+<p class="rg-art"><b>Art. 19.</b> Havendo controvérsia, a mão será suspensa e a questão decidida pela maioria dos jogadores nela não envolvidos.</p>
+<p class="rg-art"><b>Art. 20.</b> É permitida a realização de apostas paralelas (side bets) entre jogadores que já tenham desistido da mão (fold), acerca de qual dos jogadores ainda ativos a vencerá, observado o limite de 20 (vinte) fichas por aposta.</p>
+<p class="rg-par"><b>§ 1º</b> As side bets serão liquidadas em fichas ao término da mão.</p>
+<p class="rg-par"><b>§ 2º</b> Encerrada a mão por desistência (fold), sem showdown, a side bet será anulada, salvo se as cartas forem exibidas e restar claro qual jogador venceria, hipótese em que a aposta permanecerá válida e será liquidada com base nas mãos exibidas.</p>
+<p class="rg-par"><b>§ 3º</b> As side bets não poderão interferir no andamento da mão, aplicando-se aos seus participantes as vedações do art. 18.</p>
+</div></details>
+<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO V</span><span class="rg-t">DO PAGAMENTO</span></summary><div class="rg-b">
+<p class="rg-art"><b>Art. 21.</b> Os pagamentos decorrentes de cada partida observarão, obrigatoriamente, as transferências indicadas pelo Site.</p>
+<p class="rg-art"><b>Art. 22.</b> O jogador inadimplente por 45 (quarenta e cinco) dias ou mais, contados da data da partida, ficará impedido de participar de novas partidas até a quitação integral do débito.</p>
+</div></details>
+<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO VI</span><span class="rg-t">DO RANKING E DAS TEMPORADAS</span></summary><div class="rg-b">
+<p class="rg-art"><b>Art. 23.</b> Integram o ranking exclusivamente as partidas da mesa semanal, assim registradas no Site.</p>
+<p class="rg-par"><b>§ 1º</b> As partidas realizadas fora da mesa semanal serão registradas, sem cômputo para fins de ranking.</p>
+<p class="rg-par"><b>§ 2º</b> Somente os membros da Mesa integram o ranking, dele não participando os convidados.</p>
+<p class="rg-art"><b>Art. 24.</b> A classificação observará o saldo financeiro acumulado de cada jogador.</p>
+<p class="rg-art"><b>Art. 25.</b> Somente figurará no ranking o jogador que contar com, no mínimo, 3 (três) partidas da mesa semanal no período considerado, seja o geral, seja o da temporada.</p>
+<p class="rg-par"><b>Parágrafo único.</b> Os jogadores que não atingirem o mínimo previsto no caput serão relacionados à parte, com a indicação do número de partidas disputadas.</p>
+<p class="rg-art"><b>Art. 26.</b> O ano divide-se em quatro temporadas trimestrais:</p>
+<p class="rg-inc">I – janeiro a março;</p>
+<p class="rg-inc">II – abril a junho;</p>
+<p class="rg-inc">III – julho a setembro;</p>
+<p class="rg-inc">IV – outubro a dezembro.</p>
+<p class="rg-par"><b>Parágrafo único.</b> O ranking geral corresponde ao somatório de todas as temporadas.</p>
+<p class="rg-art"><b>Art. 27.</b> Em caso de empate, aplicar-se-ão, sucessivamente, os seguintes critérios: I – confronto direto; II – maior número de vitórias no período; III – melhor resultado em partida única.</p>
+</div></details>
+<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO VII</span><span class="rg-t">DAS DISPOSIÇÕES FINAIS</span></summary><div class="rg-b">
+<p class="rg-art"><b>Art. 28.</b> Os casos omissos serão resolvidos por deliberação da maioria dos jogadores presentes.</p>
+<p class="rg-par"><b>Parágrafo único.</b> A decisão proferida na forma do caput constituirá precedente, de observância obrigatória nos casos futuros análogos, salvo revisão por deliberação da maioria dos membros da Mesa.</p>
+<p class="rg-art"><b>Art. 29.</b> Havendo empate nas deliberações por maioria previstas neste Regulamento, o voto de desempate caberá ao anfitrião da partida, assim entendido o responsável pelo local em que ela se realiza.</p>
+<p class="rg-art"><b>Art. 30.</b> Este Regulamento poderá ser alterado por deliberação da maioria dos membros da Mesa.</p>
+<p class="rg-art"><b>Art. 31.</b> Este Regulamento entra em vigor na data de sua aprovação.</p>
+</div></details>
+    </div>
+  </section>
   <section id="tab-sessoes" class="hidden">
     <button class="btn gold novabtn" id="novaBtn">+ Registrar novo jogo</button>
+    <button class="quitbtn" id="quitBtn">✓ Marcar todas as dívidas até hoje como pagas</button>
   <div id="novaBox" class="hidden">
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center"><h2 id="formTitle" style="margin:0">Novo jogo</h2><button class="iconbtn light" id="closeForm" aria-label="Fechar" style="width:36px;height:36px;font-size:16px">✕</button></div><div style="height:12px"></div>
       <div class="row">
         <div><label>Data</label><input type="date" id="fDate"></div>
-        <div><label>Buy-in da noite (R$)</label><input type="number" id="fValue" min="1" step="0.5" inputmode="decimal"></div>
+        <div><label>Buy-in da noite (R$)</label><select id="fValue"><option value="25">R$ 25</option><option value="50">R$ 50</option></select></div>
       </div>
       <div class="seg light ftipo" id="fTipo" style="margin-top:10px"><button type="button" data-tp="semanal" class="on">Mesa semanal</button><button type="button" data-tp="fora">Fora da mesa</button></div>
       <div class="row" style="display:none">
@@ -847,7 +1000,7 @@ document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>showTab(b.datas
 function showTab(t){
   const prev=(document.querySelector("nav button.on")||{}).dataset;const pt=prev&&prev.tab;
   document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.tab===t));
-  ["ranking","tabela","sessoes","maos"].forEach(x=>$("tab-"+x).classList.toggle("hidden",x!==t));
+  ["ranking","tabela","sessoes","maos","regras"].forEach(x=>$("tab-"+x).classList.toggle("hidden",x!==t));
   if(t==="sessoes") render();
   if(t==="maos") renderMaos();
   if(t==="tabela"){if(pt!==t&&!document.querySelector('[data-pane="graf"]').classList.contains("hidden"))S.drawChart=true;render()}
@@ -860,6 +1013,11 @@ function resultOf(e){return Number(e.money)||0}
 function sessVal(s){return Number(s.buyinValue)||S.cfg.valuePerBuyin}
 function sessChips(s){return Number(s.chipsPerBuyin)||S.cfg.chipsPerBuyin}
 function sessLabel(s){return s.label?(s.date?`${s.label} · ${fmtDate(s.date)}`:s.label):fmtDate(s.date)}
+const MIN_RANK=3; // mínimo de jogos semanais pra aparecer no ranking
+// desempate do ranking (regulamento, art. 27): saldo → confronto direto → vitórias → melhor noite
+function rankSort(rows,ses){const h2h=(a,b)=>{let w=0;ses.forEach(s=>{const ea=(s.entries||[]).find(e=>e.playerId===a),eb=(s.entries||[]).find(e=>e.playerId===b);
+    if(ea&&eb){const ra=resultOf(ea),rb=resultOf(eb);if(ra<0&&rb<0)return;if(ra>rb)w++;else if(ra<rb)w--}});return w};
+  return rows.sort((a,b)=>Math.round((b.total-a.total)*100)||-h2h(a.id,b.id)||b.wins-a.wins||(b.best||0)-(a.best||0))}
 function computeStats(filt){
   const st={};
   S.players.forEach(p=>st[p.id]={id:p.id,name:p.name,n:0,total:0,wins:0,losses:0,best:null,worst:null,streak:0,series:[]});
@@ -892,7 +1050,7 @@ function renderTiles(list,ses){
   if(!ses.length){$("tiles").innerHTML=`<div class="empty" style="grid-column:1/-1">Nenhum jogo ainda. Registre o primeiro na aba <b>Jogos</b>.</div>`;return}
   const played=list.filter(p=>p.n);
   const nm=id=>esc(pname(id).replace(/ \(.+\)$/,""));
-  const leader=[...played].sort((a,b)=>b.total-a.total)[0];
+  const leader=rankSort([...played].filter(p=>p.n>=MIN_RANK),ses)[0];
   const last3=ses.slice(-3),t={};last3.forEach(s=>reg(s).forEach(e=>t[e.playerId]=(t[e.playerId]||0)+resultOf(e)));
   const hot=Object.entries(t).sort((a,b)=>b[1]-a[1])[0];
   const ls=ses[ses.length-1],w=[...(ls.entries||[])].sort((a,b)=>resultOf(b)-resultOf(a))[0];
@@ -927,16 +1085,18 @@ function renderSeasons(ses){
   $("champ").innerHTML=ch;
 }
 function renderRank(list,ses){
-  const rows=[...list].filter(p=>p.n).sort((a,b)=>b.total-a.total);
+  const rows=rankSort([...list].filter(p=>p.n>=MIN_RANK),ses);
+  const wait=[...list].filter(p=>p.n&&p.n<MIN_RANK).sort((a,b)=>b.n-a.n||b.total-a.total);
   const prev={};
-  if(ses.length>1){const last=ses[ses.length-1];const t={};
-    ses.slice(0,-1).forEach(s=>reg(s).forEach(e=>t[e.playerId]=(t[e.playerId]||0)+resultOf(e)));
-    Object.entries(t).sort((a,b)=>b[1]-a[1]).forEach(([id],i)=>prev[id]=i+1);
+  if(ses.length>1){const last=ses[ses.length-1];const t={},c={};
+    ses.slice(0,-1).forEach(s=>reg(s).forEach(e=>{t[e.playerId]=(t[e.playerId]||0)+resultOf(e);c[e.playerId]=(c[e.playerId]||0)+1}));
+    Object.entries(t).filter(([id])=>c[id]>=MIN_RANK).sort((a,b)=>b[1]-a[1]).forEach(([id],i)=>prev[id]=i+1);
     $("rankSub").textContent=`Setas comparam com o ranking antes da última noite (${sessLabel(last)}).`;
   }else $("rankSub").textContent="";
   const move=(id,pos)=>{if(ses.length<2)return"";if(!(id in prev))return`<span class="nb sm">novo</span>`;const d=prev[id]-pos;
     return d>0?`<span class="mv up">▲${d}</span>`:d<0?`<span class="mv dn">▼${-d}</span>`:`<span class="mv eq">–</span>`};
-  if(!rows.length){$("rankTable").innerHTML=`<div class="empty">O saldo aparece depois da primeira sessão.</div>`;return}
+  const waitHTML=wait.length?`<div class="rk-wait"><div class="rk-wait-h">Ainda sem ${MIN_RANK} jogos</div>${wait.map(p=>`<span class="rk-w" data-prof="${esc(p.id)}">${avatar(p.id,26)}${esc(sname(p.id))} <b>${p.n}/${MIN_RANK}</b></span>`).join("")}</div>`:"";
+  if(!rows.length){$("rankTable").innerHTML=`<div class="empty">${ses.length?`Ninguém tem ${MIN_RANK} jogos ainda${S.season?" nessa temporada":""}.`:"O saldo aparece depois da primeira sessão."}</div>`+waitHTML;return}
   const shown=S.showAll?rows:rows.slice(0,5);
   $("rankTable").innerHTML=shown.map((p,i)=>`<div class="prow" data-prof="${esc(p.id)}">
       <span class="pos-n">${i===0?'<span class="crown-a">👑</span>':i+1}${move(p.id,i+1)}</span>${p.streak>=3?`<span class="onfire">${avatar(p.id,64)}</span>`:avatar(p.id,64)}
@@ -944,7 +1104,7 @@ function renderRank(list,ses){
         <div class="meta">${p.n} ${p.n===1?"jogo":"jogos"} · <b class="v">${p.wins}V</b> · <b class="d">${p.losses}D</b>${p.n-p.wins-p.losses?` · ${p.n-p.wins-p.losses}E`:""}</div></div>
       <div class="sal ${cls(p.total)}">${brl(p.total)}<div class="form5" title="últimos 5 jogos">${(()=>{const mine=ses.filter(x=>(x.entries||[]).some(e=>e.playerId===p.id)).slice(-5);return [...Array(5-mine.length).fill(null),...mine]})().map((x,k,arr)=>{const e=x?(x.entries||[]).find(e=>e.playerId===p.id):null;const r=e?resultOf(e):null;const t=r===null?"x":r>0?"w":r<0?"l":"e";
           return `<span class="f5 ${t}${k===arr.length-1?" last":""}" style="--j:${k}" title="${x?esc(sessLabel(x)):"ainda sem jogo"}">${F5ICON[t]}</span>`}).join("")}</div></div>
-    </div>`).join("")+(rows.length>5?`<button class="more" id="moreBtn">${S.showAll?"Mostrar só o top 5 ▴":`Ver todos os ${rows.length} jogadores ▾`}</button>`:"")+`<p class="muted" style="margin:10px 0 0">V = vitória (saiu no lucro) · D = derrota · E = empate. Bolinhas = últimos 5 jogos de cada um, do mais antigo pro mais recente (o maior é o último); cinza escuro = ainda não tem 5 jogos.</p>`;
+    </div>`).join("")+(rows.length>5?`<button class="more" id="moreBtn">${S.showAll?"Mostrar só o top 5 ▴":`Ver todos os ${rows.length} jogadores ▾`}</button>`:"")+waitHTML+`<p class="muted" style="margin:10px 0 0">V = vitória (saiu no lucro) · D = derrota · E = empate. Bolinhas = últimos 5 jogos de cada um, do mais antigo pro mais recente (o maior é o último); cinza escuro = ainda não tem 5 jogos.</p>`;
 }
 document.addEventListener("click",e=>{if(e.target&&e.target.id==="moreBtn"){S.showAll=!S.showAll;render()}});
 S.histDesc=true;S.unit="brl";
@@ -1095,16 +1255,20 @@ function renderRecords(ses){
       <div class="${c}" style="font-weight:700;font-size:${i===0?18:15}px;font-variant-numeric:tabular-nums">${brl(x.v)}</div></div>`).join(""):`<div class="muted">${emptyTxt}</div>`}
   </div>`;
   const P=playerRuns(ses);S.runs=P;
-  const cnt={};Object.entries(P).forEach(([pid,p])=>{cnt[pid]={w:p.seq.filter(g=>g.r>0).length,l:p.seq.filter(g=>g.r<0).length,n:p.seq.length}});
+  // quantas vezes cada um foi o 1º da noite (maior ganho) e o último (maior perda)
+  const tb=s=>{const es=(s.entries||[]).map(e=>({id:e.playerId,r:resultOf(e)}));if(!es.length)return {top:[],bot:[]};const mx=Math.max(...es.map(x=>x.r)),mn=Math.min(...es.map(x=>x.r));
+    return {top:mx>0?es.filter(x=>x.r===mx).map(x=>x.id):[],bot:mn<0?es.filter(x=>x.r===mn).map(x=>x.id):[]}};
+  const cnt={};Object.entries(P).forEach(([pid,p])=>{cnt[pid]={w:0,l:0,n:p.seq.length}});
+  ses.forEach(s=>{const {top,bot}=tb(s);top.forEach(id=>cnt[id]&&cnt[id].w++);bot.forEach(id=>cnt[id]&&cnt[id].l++)});
   const cblock=(title,t)=>{const c=t==="w"?"pos":"neg";const arr=Object.entries(cnt).filter(([,v])=>v[t]>0).sort((a,b)=>b[1][t]-a[1][t]||a[1].n-b[1].n);
     if(!arr.length)return `<div style="flex:1;min-width:240px">${lbl(title)}<div class="muted" style="padding:6px 0">Ninguém ainda.</div></div>`;
     const top=arr[0][1][t];const lead=arr.filter(([,v])=>v[t]===top);const rest=arr.filter(([,v])=>v[t]<top).slice(0,Math.max(0,3-lead.length));
-    const newIds=new Set(reg(ses[ses.length-1]).filter(e=>t==="w"?resultOf(e)>0:resultOf(e)<0).map(e=>e.playerId));
+    const newIds=new Set(ses.length?tb(ses[ses.length-1])[t==="w"?"top":"bot"]:[]);
     return `<div style="flex:1;min-width:240px">${lbl(title)}
       <div class="streak" style="background:${c==="pos"?"rgba(95,211,138,.13)":"rgba(242,121,109,.13)"}"><span style="display:flex;flex:0 0 auto">${lead.slice(0,4).map(([id],i)=>`<span data-prof="${esc(id)}" style="margin-left:${i?-12:0}px;position:relative;z-index:${10-i};display:inline-flex">${avatar(id,40)}</span>`).join("")}</span>
         <div style="flex:1;min-width:0"><div style="font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${lead.map(([id])=>esc(pname(id))).join(", ")}${lead.some(([id])=>newIds.has(id))?" "+NEWB:""}</div><div class="muted" style="font-size:12px">${lead.length>1?"empatados · ":""}em ${lead[0][1].n} ${lead[0][1].n===1?"jogo":"jogos"}${lead.length>1?" (cada)":""}</div></div>
-        <div class="${c}" style="font-weight:800;font-size:18px;white-space:nowrap">${top} ${t==="w"?"V":"D"}</div></div>
-      ${rest.map(([id,v],i)=>`<div data-prof="${esc(id)}" style="display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:12px;margin-top:6px;background:var(--chip);cursor:pointer"><span class="muted" style="width:16px;text-align:center;font-weight:700">${arr.filter(([,o])=>o[t]>v[t]).length+1}º</span>${avatar(id,28)}<span style="flex:1;font-weight:600">${esc(pname(id))}</span><span class="${c}" style="font-weight:700">${v[t]} ${t==="w"?"V":"D"}</span></div>`).join("")}
+        <div class="${c}" style="font-weight:800;font-size:18px;white-space:nowrap">${top}×</div></div>
+      ${rest.map(([id,v],i)=>`<div data-prof="${esc(id)}" style="display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:12px;margin-top:6px;background:var(--chip);cursor:pointer"><span class="muted" style="width:16px;text-align:center;font-weight:700">${arr.filter(([,o])=>o[t]>v[t]).length+1}º</span>${avatar(id,28)}<span style="flex:1;font-weight:600">${esc(pname(id))}</span><span class="${c}" style="font-weight:700">${v[t]}×</span></div>`).join("")}
     </div>`};
   const sblock=(title,key,t,cur)=>{const b=bestRuns(P,t,cur);const c=t==="w"?"pos":"neg";const ok=b.len>=(cur?1:2);
     return `<div style="flex:1;min-width:240px">${lbl(title)}
@@ -1116,7 +1280,7 @@ function renderRecords(ses){
   $("records").innerHTML=`<div class="row" style="gap:16px">${block("Maiores vitórias",wins,"pos","Ninguém ganhou ainda.")}${block("Maiores derrotas",losses,"neg","Ninguém perdeu ainda.")}</div>
   <div class="row" style="gap:16px;margin-top:10px">${sblock("Maior sequência de vitórias","bw","w",false)}${sblock("Maior sequência de derrotas","bl","l",false)}</div>
   <div class="row" style="gap:16px;margin-top:10px">${sblock("Sequência atual de vitórias","cw","w",true)}${sblock("Sequência atual de derrotas","cl","l",true)}</div>
-  <div class="row" style="gap:16px;margin-top:10px">${cblock("Mais vitórias (all time)","w")}${cblock("Mais derrotas (all time)","l")}</div>
+  <div class="row" style="gap:16px;margin-top:10px">${cblock("Mais vezes o maior ganhador da noite","w")}${cblock("Mais vezes o maior perdedor da noite","l")}</div>
   <p class="muted" style="margin:6px 0 0">Toque numa sequência pra ver jogo a jogo. Conta só os jogos em que a pessoa jogou: faltar não quebra, empatar quebra.</p>`;
   document.querySelectorAll("[data-streak]").forEach(b=>b.onclick=()=>openStreak(b.dataset.streak));
 }
@@ -1171,6 +1335,17 @@ function renderFreq(list,ses){
 function regText(s){const t=Number(s.registeredAt)||(s.legacy?1793714545000:0);if(!t)return"";const d=new Date(t);return "Registrado em "+d.toLocaleDateString("pt-BR")+" às "+d.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})}
 function niceStep(r){const p=Math.pow(10,Math.floor(Math.log10(r||1)));const f=r/p;return (f<1.5?1:f<3?2:f<7?5:10)*p}
 
+// quita todas as dívidas das noites até hoje (marca como pagas todas as transferências do acerto)
+(function quitAll(){const b=$("quitBtn");if(!b)return;let arm=0;
+  b.onclick=async()=>{if(!S.db){banner("Sem conexão com o banco de dados.");return}
+    if(!arm){arm=1;b.classList.add("arm");b.textContent="Toque de novo pra confirmar";setTimeout(()=>{if(arm===1){arm=0;b.classList.remove("arm");b.textContent="✓ Marcar todas as dívidas até hoje como pagas"}},4000);return}
+    arm=2;b.disabled=true;b.textContent="Marcando…";const today=todayISO();let n=0;
+    try{for(const s of [...S.sessions]){if(!s.date||s.date>today)continue;const t=settle(s.entries||[]);const paid={...(s.paid||{})};let ch=false;
+        t.forEach(x=>{const k=x.from+">"+x.to;if(!paid[k]){paid[k]=Date.now();ch=true}});
+        if(ch){const doc={...s};delete doc.id;delete doc.legacy;delete doc.fixed;doc.paid=paid;await S.db.collection("sessions").doc(s.id).set(doc);n++}}
+      b.textContent=n?`✓ ${n} ${n===1?"noite quitada":"noites quitadas"}`:"✓ Já estava tudo pago"}
+    catch(e){banner(errMsg(e));b.textContent="✓ Marcar todas as dívidas até hoje como pagas"}
+    setTimeout(()=>{arm=0;b.disabled=false;b.classList.remove("arm");b.textContent="✓ Marcar todas as dívidas até hoje como pagas"},3500)}})();
 function renderSessions(){
   const ses=sortedSessions().reverse();
   if(!ses.length){$("mesaBox").innerHTML=`<div class="empty">Nenhum jogo registrado ainda.</div>`;$("sessList").innerHTML="";return}
@@ -1236,7 +1411,7 @@ function askDelete(b){
 /* ---------- form ---------- */
 function resetForm(keep){
   S.editing=null;$("formTitle").textContent="Novo jogo";$("cancelEdit").classList.add("hidden");
-  $("fDate").value=todayISO();$("fNotes").value="";$("saveMsg").textContent="";$("fValue").value=S.cfg.valuePerBuyin;S.editLabel="";setTipo("semanal");
+  $("fDate").value=todayISO();$("fNotes").value="";$("saveMsg").textContent="";$("fValue").value=[25,50].includes(Number(S.cfg.valuePerBuyin))?S.cfg.valuePerBuyin:25;S.editLabel="";setTipo("semanal");
   S.draft={};formPlayers().forEach(p=>S.draft[p.id]={on:false,chips:""});S.seats=[];
   renderEntries();
 }
@@ -1248,7 +1423,7 @@ function startEdit(id){
   (s.entries||[]).forEach(e=>{const c=e.chips!=null?Number(e.chips):Math.round(resultOf(e)/sessVal(s)*sessChips(s)*100)/100;S.draft[e.playerId]={on:true,chips:String(c),buyins:buyinsOf(e,s),final:String(finalOf(e,s))}});
   renderEntries();showTabRaw("sessoes");openForm();
 }
-function showTabRaw(t){document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.tab===t));["ranking","tabela","sessoes","maos"].forEach(x=>$("tab-"+x).classList.toggle("hidden",x!==t))}
+function showTabRaw(t){document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.tab===t));["ranking","tabela","sessoes","maos","regras"].forEach(x=>$("tab-"+x).classList.toggle("hidden",x!==t))}
 $("cancelEdit").onclick=()=>{resetForm();closeForm()};
 $("novaBtn").onclick=()=>{if(!S.editing)resetForm();openForm()};
 $("closeForm").onclick=()=>{resetForm();closeForm()};
@@ -1375,12 +1550,13 @@ function renderCheck(){
     ?`<div class="check ok">✓ Bateu: os saldos somam zero.</div>`
     :`<div class="check bad">Os saldos não fecham: somam ${sum>0?"+":""}${sum.toLocaleString("pt-BR")} fichas (${brl(sum*curVal()/S.cfg.chipsPerBuyin)}). Dá pra salvar mesmo assim, mas vale conferir.</div>`;
 }
-$("fValue").oninput=()=>updateEntryHints();
+$("fValue").oninput=$("fValue").onchange=()=>updateEntryHints();
 
 $("saveBtn").onclick=async()=>{
   if(!S.db){$("saveMsg").textContent="Sem conexão com o banco de dados — não dá pra salvar agora.";return}
   const on=formPlayers().filter(p=>S.draft[p.id]&&S.draft[p.id].on);
-  if(on.length<2){$("saveMsg").textContent="Marque pelo menos 2 jogadores.";return}
+  if(on.length<4){$("saveMsg").textContent="A partida precisa de pelo menos 4 jogadores (regulamento, art. 3º).";return}
+  if(![25,50].includes(curVal())){$("saveMsg").textContent="O buy-in tem que ser R$ 25 ou R$ 50 (regulamento, art. 4º).";return}
   if(on.some(p=>{const c=parseChips(S.draft[p.id].chips);return c===null||isNaN(c)})){$("saveMsg").textContent="Preencha o saldo em fichas de todos que jogaram (0 se empatou).";return}
   const date=$("fDate").value||"";
   const doc={date,tipo:S.tipo||"semanal",label:S.editLabel||"",buyinValue:curVal(),chipsPerBuyin:S.cfg.chipsPerBuyin,notes:$("fNotes").value.trim().slice(0,500),
@@ -1438,6 +1614,7 @@ function errMsg(e){
 }
 function applyWrite(){
   if(!S.canWrite){$("novaBtn").classList.add("hidden");$("novaBox").classList.add("hidden")}
+  $("quitBtn")&&$("quitBtn").classList.toggle("hidden",!S.canWrite);
   ["addPlayer","newPlayer","saveCfg","cChips","cValue"].forEach(id=>$(id).disabled=!S.canWrite);
   if(!S.canWrite)banner("Modo leitura: você vê as estatísticas, mas não registra sessões.");
 }
@@ -1509,7 +1686,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&S.profile)closeProf
 function renderProfile(){
   const id=S.profile;if(!id)return;
   const {list,ses}=computeStats();
-  const ranked=list.filter(p=>p.n).sort((a,b)=>b.total-a.total);
+  const ranked=rankSort(list.filter(p=>p.n>=MIN_RANK),ses);
   const p=list.find(x=>x.id===id);
   const guest=isGuest(id);
   const mine=ses.map(s=>({s,e:(s.entries||[]).find(e=>e.playerId===id)})).filter(x=>x.e);
@@ -1525,7 +1702,7 @@ function renderProfile(){
   const buyins=mine.reduce((t,x)=>t+buyinsOf(x.e,x.s)*sessVal(x.s),0);const nBi=mine.reduce((t,x)=>t+buyinsOf(x.e,x.s),0);
   const roi=buyins?total/buyins*100:0;
   // gráfico: barras por noite + linha acumulada
-  const W=Math.min(680,($("profBody").clientWidth||340)),H=170,L=8,R=8,T=14,B=26;
+  const W=Math.min(680,($("profBody").clientWidth||340)),H=180,L=8,R=8,T=14,B=34;
   let acc=0;const cum=res.map(r=>acc+=r);
   const vals=[0,...res,...cum];let mn=Math.min(...vals),mx=Math.max(...vals);if(mn===mx){mn-=10;mx+=10}
   const padv=(mx-mn)*.08;mn-=padv;mx+=padv;
@@ -1535,19 +1712,27 @@ function renderProfile(){
   res.forEach((r,i)=>{const w=Math.max(4,Math.min(26,bw2*.6));g+=`<rect x="${cx(i)-w/2}" y="${Math.min(y(0),y(r))}" width="${w}" height="${Math.max(1.5,Math.abs(y(r)-y(0)))}" rx="3" fill="${r>=0?"#7cc79a":"#ee9a91"}"/>`});
   g+=`<polyline points="${cum.map((v,i)=>`${cx(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ")}" fill="none" stroke="${c}" stroke-width="2.6" stroke-linejoin="round"/>`;
   cum.forEach((v,i)=>g+=`<circle cx="${cx(i)}" cy="${y(v)}" r="3" fill="#0f3324" stroke="${c}" stroke-width="2"/>`);
-  const every=Math.max(1,Math.ceil(n/Math.floor((W-L-R)/44)));
-  mine.forEach((x,i)=>{if(i%every&&i!==n-1)return;g+=`<text x="${cx(i)}" y="${H-8}" font-size="10.5" text-anchor="middle" fill="#8a867b">${esc(x.s.date?fmtDate(x.s.date).slice(0,5):(x.s.label||""))}</text>`});
+  // todas as datas: se não couberem lado a lado, alterna em duas linhas
+  const stag=bw2<40,fs=bw2<26?9:10.5;
+  mine.forEach((x,i)=>{g+=`<text x="${cx(i)}" y="${stag&&i%2?H-1:H-12}" font-size="${fs}" text-anchor="middle" fill="#8a867b">${esc(x.s.date?fmtDate(x.s.date).slice(0,5):(x.s.label||""))}</text>`});
   // retrospecto contra cada um (noites juntos: quem terminou melhor)
   const h2h={};
-  mine.forEach(({s,e})=>{const me=resultOf(e);reg(s).forEach(o=>{if(o.playerId===id)return;const k=o.playerId;const r=resultOf(o);const h=h2h[k]||(h2h[k]={n:0,w:0,l:0});h.n++;if(me>r)h.w++;else if(me<r)h.l++;})});
-  const h2hRows=Object.entries(h2h).sort((a,b)=>b[1].n-a[1].n||((b[1].w-b[1].l)-(a[1].w-a[1].l))).map(([oid,h])=>`<div class="h2h" data-prof="${esc(oid)}">${avatar(oid,30)}<div style="flex:1;min-width:0"><div style="font-weight:600;font-size:14px">${esc(pname(oid))}</div><div class="muted" style="font-size:11.5px">${h.n} ${h.n===1?"noite":"noites"} juntos</div></div>
+  mine.forEach(({s,e})=>{const me=resultOf(e);reg(s).forEach(o=>{if(o.playerId===id)return;const k=o.playerId;const r=resultOf(o);const h=h2h[k]||(h2h[k]={n:0,w:0,l:0,x:0,list:[]});const skip=me<0&&r<0;h.list.push({s,me,r,skip});if(skip){h.x++;return}h.n++;if(me>r)h.w++;else if(me<r)h.l++;})});
+  const h2hRows=Object.entries(h2h).sort((a,b)=>(b[1].n+b[1].x)-(a[1].n+a[1].x)||b[1].n-a[1].n||((b[1].w-b[1].l)-(a[1].w-a[1].l))||b[1].w-a[1].w||pname(a[0]).localeCompare(pname(b[0]),"pt-BR")).map(([oid,h])=>`<div class="h2h" data-h2h="${esc(oid)}">${avatar(oid,30)}<div style="flex:1;min-width:0"><div style="font-weight:600;font-size:14px">${esc(pname(oid))}</div><div class="muted" style="font-size:11.5px">${h.n+h.x} ${h.n+h.x===1?"noite":"noites"} juntos</div></div>
     <div class="h2hbar"><span style="flex:${h.w||0.0001};background:#7cc79a"></span><span style="flex:${h.n-h.w-h.l||0.0001};background:rgba(255,255,255,.12)"></span><span style="flex:${h.l||0.0001};background:#ee9a91"></span></div>
-    <div style="width:54px;text-align:right;font-weight:700;font-size:13px"><span class="pos">${h.w}</span>–<span class="neg">${h.l}</span></div></div>`).join("");
+    <div style="width:54px;text-align:right;font-weight:700;font-size:13px"><span class="pos">${h.w}</span>–<span class="neg">${h.l}</span></div><span class="h2hcar">›</span></div>
+    <div class="h2hdet hidden" data-h2hd="${esc(oid)}">
+      <div class="h2hsum"><span>Nessas noites: ${esc(sname(id))} <b class="${cls(h.list.reduce((a,x)=>a+x.me,0))}">${brl(h.list.reduce((a,x)=>a+x.me,0))}</b></span><span>${esc(sname(oid))} <b class="${cls(h.list.reduce((a,x)=>a+x.r,0))}">${brl(h.list.reduce((a,x)=>a+x.r,0))}</b></span></div>
+      <table class="h2ht"><thead><tr><th>Dia</th><th>${esc(sname(id))}</th><th>${esc(sname(oid))}</th><th></th></tr></thead><tbody>
+      ${[...h.list].reverse().map(x=>`<tr${x.skip?' style="opacity:.55"':""}><td>${esc(x.s.date?fmtDate(x.s.date):sessLabel(x.s))}</td><td class="${cls(x.me)}"><b>${brl(x.me)}</b></td><td class="${cls(x.r)}">${brl(x.r)}</td><td>${x.skip?'<span class="h2hb" style="color:#8a867b">não conta</span>':x.me>x.r?'<span class="h2hb pos">na frente</span>':x.me<x.r?'<span class="h2hb neg">atrás</span>':'<span class="h2hb">empate</span>'}</td></tr>`).join("")}
+      </tbody></table>
+      <button class="h2hgo" data-prof="${esc(oid)}">Ver perfil de ${esc(sname(oid))} ›</button>
+    </div>`).join("");
   const tile=(k,v,s)=>`<div class="tile"><div class="k">${k}</div><div class="v">${v}</div>${s?`<div class="s">${s}</div>`:""}</div>`;
   $("profBody").innerHTML=`
     <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px"><span class="pf-av${PHOTOS[id]?" zoom":""}" ${PHOTOS[id]?`data-full="${esc(id)}"`:""}>${avatar(id,92)}</span>
       <div><div style="font-family:'DM Serif Display',serif;font-size:28px;line-height:1.1">${esc(pname(id))} ${fire({streak:cw})}</div>
-      <div class="muted" style="margin-top:4px">${guest?"Convidado":pos?`${pos}º no ranking geral`:""}</div>
+      <div class="muted" style="margin-top:4px">${guest?"Convidado":pos?`${pos}º no ranking geral`:`fora do ranking · ${n} de ${MIN_RANK} jogos`}</div>
       <div class="${cls(total)}" style="font-size:24px;font-weight:800;margin-top:4px">${brl(total)}</div></div></div>
     <div class="tiles">
       ${tile("Jogos",n,`<b class="pos">${wins}V</b> · <b class="neg">${losses}D</b>${n-wins-losses?` · ${n-wins-losses}E`:""}`)}
@@ -1561,7 +1746,7 @@ function renderProfile(){
     <h3 class="ph">Noite a noite</h3>
     <svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block">${g}</svg>
     <p class="muted" style="margin:4px 0 0;font-size:12px">Barras = resultado de cada noite · linha = saldo acumulado.</p>
-    ${h2hRows?`<h3 class="ph">Contra cada um</h3><p class="muted" style="margin:-4px 0 8px;font-size:12px">Nas noites em que jogaram juntos, quantas vezes ${esc(pname(id))} terminou na frente (verde) ou atrás (vermelho).</p>${h2hRows}`:""}
+    ${h2hRows?`<h3 class="ph">Contra cada um</h3><p class="muted" style="margin:-4px 0 8px;font-size:12px">Nas noites em que jogaram juntos, quantas vezes ${esc(pname(id))} terminou na frente (verde) ou atrás (vermelho). Noites em que os dois perderam aparecem na lista, mas não contam.</p>${h2hRows}`:""}
     <h3 class="ph">Histórico</h3>
     <table><tbody>${[...mine].reverse().map(({s,e})=>`<tr><td>${esc(sessLabel(s))}<div class="muted" style="font-size:11px">buy-in ${brlPlain(sessVal(s))}</div></td><td class="${cls(resultOf(e))}"><b>${brl(resultOf(e))}</b></td></tr>`).join("")}</tbody></table>`;
 }
@@ -1603,7 +1788,7 @@ function waText(s){
   t+=`*Resultado da mesa*\n`+es.map((e,i)=>`${resultOf(e)>0&&med[i]?med[i]:resultOf(e)<0?"🔻":"▪️"} ${pname(e.playerId)}${isGuest(e.playerId)?"*":""}: ${sg(resultOf(e))}`).join("\n");
   const st=settle(s.entries||[]);if(st.length)t+=`\n\n💸 *Acerto*\n`+st.map(x=>{const pk=(S.pix||{})[x.to];const ok=(s.paid||{})[x.from+">"+x.to];return `${ok?"✅":"⬜"} ${sname(x.from)} → ${sname(x.to)}: ${brl0(x.v)}${pk&&!ok?`\n     Pix: ${pk}`:""}`}).join("\n");
   if(gi===chron.length-1&&chron.length>1){ // ranking só faz sentido no último jogo
-    const tot=(arr)=>{const m={};arr.forEach(x=>reg(x).forEach(e=>m[e.playerId]=(m[e.playerId]||0)+resultOf(e)));return Object.entries(m).sort((a,b)=>b[1]-a[1])};
+    const tot=(arr)=>{const m={},c={};arr.forEach(x=>reg(x).forEach(e=>{m[e.playerId]=(m[e.playerId]||0)+resultOf(e);c[e.playerId]=(c[e.playerId]||0)+1}));return Object.entries(m).filter(([id])=>c[id]>=MIN_RANK).sort((a,b)=>b[1]-a[1])};
     const now=tot(chron),before=tot(chron.slice(0,-1));const pb={};before.forEach(([id],i)=>pb[id]=i+1);
     t+=`\n\n📊 *Ranking geral*\n`+now.slice(0,5).map(([id,v],i)=>{const dd=pb[id]?pb[id]-(i+1):null;return `${i+1}º ${pname(id)} ${sg(v)}${dd>0?` ⬆️${dd}`:dd<0?` ⬇️${-dd}`:""}`}).join("\n");
   }
@@ -1709,7 +1894,7 @@ function renderGame(){
 }
 
 /* ---------- animações ---------- */
-const TABS=["ranking","tabela","sessoes","maos"];
+const TABS=["ranking","tabela","sessoes","maos","regras"];
 
 /* ---------- aba Mãos ---------- */
 const RANGES={
@@ -1752,6 +1937,8 @@ function renderMaos(){
   $("rngSeats").innerHTML=seats.map((p,i)=>`<span>${i+1}º · <b>${p}</b></span>`).join("")+`<span><b>SB</b></span><span>BB · defende</span>`;
 }
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-rp]");if(b){rngPos=b.dataset.rp;renderMaos()}});
+document.addEventListener("click",e=>{const r=e.target.closest&&e.target.closest(".h2h[data-h2h]");if(!r)return;const d=document.querySelector(`[data-h2hd="${CSS.escape(r.dataset.h2h)}"]`);if(!d)return;
+  const open=d.classList.toggle("hidden")===false;r.classList.toggle("open",open)});
 function adminSync(){const nav=document.querySelector("nav.appnav");if(!nav)return;const a=isAdmin();nav.classList.toggle("admin",a);
   if(!a&&!$("tab-maos").classList.contains("hidden"))showTab("ranking");setTimeout(moveInk,30)}
 function isAdmin(){return true;return !!getPin()}
@@ -1765,6 +1952,13 @@ function animTab(t,prev){
   moveInk();
 }
 function stagger(sel){document.querySelectorAll(sel).forEach((r,i)=>{r.style.setProperty("--i",i);r.classList.remove("pop");void r.offsetWidth;r.classList.add("pop")})}
+
+/* navegação lateral: abre/fecha o menu e fecha ao escolher uma aba */
+(function sideNav(){document.body.classList.add("sidenav");
+  const tg=o=>document.body.classList.toggle("navopen",o);
+  $("navBtn").onclick=()=>tg(!document.body.classList.contains("navopen"));$("navScrim").onclick=()=>tg(false);
+  document.querySelectorAll("nav.appnav button").forEach(b=>b.addEventListener("click",()=>setTimeout(()=>tg(false),120)));
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")tg(false)})})();
 function moveInk(){const on=document.querySelector("nav button.on"),ink=$("navInk");if(!on||!ink)return;
   ink.style.width=on.offsetWidth+"px";ink.style.transform=`translateX(${on.offsetLeft}px)`;ink.style.height=on.offsetHeight+"px";ink.style.top=on.offsetTop+"px"}
 window.addEventListener("resize",()=>setTimeout(moveInk,50));
