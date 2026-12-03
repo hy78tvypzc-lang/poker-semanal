@@ -841,7 +841,7 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
 <p class="rg-inc">II – a exibição de cartas a outro jogador;</p>
 <p class="rg-inc">III – o uso de aparelho celular para consulta relativa ao jogo.</p>
 <p class="rg-art"><b>Art. 19.</b> Havendo controvérsia, a mão será suspensa e a questão decidida pela maioria dos jogadores nela não envolvidos.</p>
-<p class="rg-art"><b>Art. 20.</b> É permitida a realização de apostas paralelas (side bets) entre jogadores que já tenham desistido da mão (fold), acerca de qual dos jogadores ainda ativos a vencerá, observado o limite de 20 (vinte) fichas por aposta.</p>
+<p class="rg-art"><b>Art. 20.</b> É permitida a realização de apostas paralelas (side bets) entre jogadores que já tenham desistido da mão (fold), acerca de qual dos jogadores ainda ativos a vencerá.</p>
 <p class="rg-par"><b>§ 1º</b> As side bets serão liquidadas em fichas ao término da mão.</p>
 <p class="rg-par"><b>§ 2º</b> Encerrada a mão por desistência (fold), sem showdown, a side bet será anulada, salvo se as cartas forem exibidas e restar claro qual jogador venceria, hipótese em que a aposta permanecerá válida e será liquidada com base nas mãos exibidas.</p>
 <p class="rg-par"><b>§ 3º</b> As side bets não poderão interferir no andamento da mão, aplicando-se aos seus participantes as vedações do art. 18.</p>
@@ -1327,7 +1327,7 @@ function renderFreq(list,ses){
   $("freqTable").innerHTML=`<div class="tiles" style="margin-bottom:12px">
       <div class="tile"><div class="k">Noites jogadas</div><div class="v">${n}</div></div>
       <div class="tile"><div class="k">Média por noite</div><div class="v">${avg.toLocaleString("pt-BR",{maximumFractionDigits:1})}</div><div class="s">jogadores</div></div>
-      <div class="tile"><div class="k">Mais assíduo</div><div class="v">${esc(rows[0].name)}</div><div class="s">${rows[0].count} de ${n} noites</div></div>
+      <div class="tile"><div class="k">${rows.filter(r=>r.count===rows[0].count).length>1?"Mais assíduos":"Mais assíduo"}</div><div class="v"${rows.filter(r=>r.count===rows[0].count).length>1?' style="font-size:15px;line-height:1.3"':""}>${rows.filter(r=>r.count===rows[0].count).map(r=>esc(r.name)).join(", ")}</div><div class="s">${rows[0].count} de ${n} noites${rows.filter(r=>r.count===rows[0].count).length>1?" cada":""}</div></div>
     </div>
     <table><thead><tr><th>Jogador</th><th>Presenças</th><th>%</th><th>Seguidas</th><th class="hide-sm">Última vez</th></tr></thead><tbody>${
     rows.map(p=>`<tr data-prof="${esc(p.id)}"><td><span style="display:flex;align-items:center;gap:9px">${avatar(p.id,34)}${esc(p.name)}</span></td><td>${p.count}/${n}</td>
