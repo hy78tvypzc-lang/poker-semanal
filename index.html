@@ -830,7 +830,6 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
 <p class="rg-art"><b>Art. 14.</b> Cada jogador deverá agir exclusivamente em sua vez.</p>
 <p class="rg-par"><b>§ 1º</b> A ação fora de vez sujeitará o infrator a fold compulsório da mão, sem qualquer sanção pecuniária.</p>
 <p class="rg-par"><b>§ 2º</b> Estando ausente da mesa, quando chegada sua vez de agir, o jogador que participe da mão, considerar-se-á por ele efetuada a passagem (check) automática ou, havendo aposta a pagar, a desistência (fold).</p>
-<p class="rg-par"><b>§ 3º</b> Excetua-se do disposto no § 2º a ausência para ida ao banheiro, hipótese em que a mão aguardará o retorno do jogador.</p>
 <p class="rg-art"><b>Art. 15.</b> A declaração verbal vincula o declarante, produzindo as expressões "pago", "aumento para X" e "all-in" seus efeitos tal como enunciadas.</p>
 <p class="rg-art"><b>Art. 16.</b> É vedada a aposta fracionada (string bet), devendo o aumento ser anunciado ou realizado em movimento único, sob pena de ser considerado mero pagamento (call).</p>
 <p class="rg-par"><b>Parágrafo único.</b> A colocação silenciosa de ficha única de valor superior à aposta vigente equivale a pagamento (call).</p>
@@ -849,8 +848,7 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
 <p class="rg-inc">I – quadra: 50 (cinquenta) fichas;</p>
 <p class="rg-inc">II – straight flush: 100 (cem) fichas;</p>
 <p class="rg-inc">III – royal flush: 150 (cento e cinquenta) fichas.</p>
-<p class="rg-par"><b>§ 1º</b> O prêmio será devido ao jogador que vencer a mão no showdown ou que, já aberto o river e formada a combinação, vença em razão da desistência (fold) dos demais após sua ação, desde que exiba suas cartas.</p>
-<p class="rg-par"><b>§ 2º</b> Não será devido o prêmio se a mão for encerrada antes da abertura do river, ainda que a combinação viesse a se formar com as cartas seguintes.</p>
+<p class="rg-par"><b>Parágrafo único.</b> Somente fará jus ao prêmio o jogador que vencer a mão, não sendo devido àquele que, embora possua a combinação, não a vença.</p>
 </div></details>
 <details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO V</span><span class="rg-t">DO PAGAMENTO</span></summary><div class="rg-b">
 <p class="rg-art"><b>Art. 22.</b> Os pagamentos decorrentes de cada partida observarão, obrigatoriamente, as transferências indicadas pelo Site.</p>
@@ -1022,7 +1020,7 @@ function sessLabel(s){return s.label?(s.date?`${s.label} · ${fmtDate(s.date)}`:
 const MIN_RANK=3; // mínimo de jogos semanais pra aparecer no ranking
 // desempate do ranking (regulamento, art. 27): saldo → confronto direto → vitórias → melhor noite
 function rankSort(rows,ses){const h2h=(a,b)=>{let w=0;ses.forEach(s=>{const ea=(s.entries||[]).find(e=>e.playerId===a),eb=(s.entries||[]).find(e=>e.playerId===b);
-    if(ea&&eb){const ra=resultOf(ea),rb=resultOf(eb);if(ra<0&&rb<0)return;if(ra>rb)w++;else if(ra<rb)w--}});return w};
+    if(ea&&eb){const ra=resultOf(ea),rb=resultOf(eb);if(ra>rb)w++;else if(ra<rb)w--}});return w};
   return rows.sort((a,b)=>Math.round((b.total-a.total)*100)||-h2h(a.id,b.id)||b.wins-a.wins||(b.best||0)-(a.best||0))}
 function computeStats(filt){
   const st={};
@@ -1723,14 +1721,14 @@ function renderProfile(){
   mine.forEach((x,i)=>{g+=`<text x="${cx(i)}" y="${stag&&i%2?H-1:H-12}" font-size="${fs}" text-anchor="middle" fill="#8a867b">${esc(x.s.date?fmtDate(x.s.date).slice(0,5):(x.s.label||""))}</text>`});
   // retrospecto contra cada um (noites juntos: quem terminou melhor)
   const h2h={};
-  mine.forEach(({s,e})=>{const me=resultOf(e);reg(s).forEach(o=>{if(o.playerId===id)return;const k=o.playerId;const r=resultOf(o);const h=h2h[k]||(h2h[k]={n:0,w:0,l:0,x:0,list:[]});const skip=me<0&&r<0;h.list.push({s,me,r,skip});if(skip){h.x++;return}h.n++;if(me>r)h.w++;else if(me<r)h.l++;})});
+  mine.forEach(({s,e})=>{const me=resultOf(e);reg(s).forEach(o=>{if(o.playerId===id)return;const k=o.playerId;const r=resultOf(o);const h=h2h[k]||(h2h[k]={n:0,w:0,l:0,x:0,list:[]});const skip=false;h.list.push({s,me,r,skip});if(skip){h.x++;return}h.n++;if(me>r)h.w++;else if(me<r)h.l++;})});
   const h2hRows=Object.entries(h2h).sort((a,b)=>(b[1].n+b[1].x)-(a[1].n+a[1].x)||b[1].n-a[1].n||((b[1].w-b[1].l)-(a[1].w-a[1].l))||b[1].w-a[1].w||pname(a[0]).localeCompare(pname(b[0]),"pt-BR")).map(([oid,h])=>`<div class="h2h" data-h2h="${esc(oid)}">${avatar(oid,30)}<div style="flex:1;min-width:0"><div style="font-weight:600;font-size:14px">${esc(pname(oid))}</div><div class="muted" style="font-size:11.5px">${h.n+h.x} ${h.n+h.x===1?"noite":"noites"} juntos</div></div>
     <div class="h2hbar"><span style="flex:${h.w||0.0001};background:#7cc79a"></span><span style="flex:${h.n-h.w-h.l||0.0001};background:rgba(255,255,255,.12)"></span><span style="flex:${h.l||0.0001};background:#ee9a91"></span></div>
     <div style="width:54px;text-align:right;font-weight:700;font-size:13px"><span class="pos">${h.w}</span>–<span class="neg">${h.l}</span></div><span class="h2hcar">›</span></div>
     <div class="h2hdet hidden" data-h2hd="${esc(oid)}">
-      <div class="h2hsum"><span>Nessas noites: ${esc(sname(id))} <b class="${cls(h.list.reduce((a,x)=>a+x.me,0))}">${brl(h.list.reduce((a,x)=>a+x.me,0))}</b></span><span>${esc(sname(oid))} <b class="${cls(h.list.reduce((a,x)=>a+x.r,0))}">${brl(h.list.reduce((a,x)=>a+x.r,0))}</b></span></div>
-      <table class="h2ht"><thead><tr><th>Dia</th><th>${esc(sname(id))}</th><th>${esc(sname(oid))}</th><th></th></tr></thead><tbody>
-      ${[...h.list].reverse().map(x=>`<tr${x.skip?' style="opacity:.55"':""}><td>${esc(x.s.date?fmtDate(x.s.date):sessLabel(x.s))}</td><td class="${cls(x.me)}"><b>${brl(x.me)}</b></td><td class="${cls(x.r)}">${brl(x.r)}</td><td>${x.skip?'<span class="h2hb" style="color:#8a867b">não conta</span>':x.me>x.r?'<span class="h2hb pos">na frente</span>':x.me<x.r?'<span class="h2hb neg">atrás</span>':'<span class="h2hb">empate</span>'}</td></tr>`).join("")}
+      <div class="h2hsum"><span>Nessas noites: ${esc(sname(id))} <b class="${cls(h.list.reduce((a,x)=>a+x.me,0))}">${brl(h.list.reduce((a,x)=>a+x.me,0))}</b></span><span>${esc(sname(oid))} <b class="${cls(h.list.reduce((a,x)=>a+x.r,0))}">${brl(h.list.reduce((a,x)=>a+x.r,0))}</b></span><span>Diferença <b class="${cls(h.list.reduce((a,x)=>a+x.me-x.r,0))}">${brl(h.list.reduce((a,x)=>a+x.me-x.r,0))}</b></span></div>
+      <table class="h2ht"><thead><tr><th>Dia</th><th>${esc(sname(id))}</th><th>${esc(sname(oid))}</th><th>Diferença</th></tr></thead><tbody>
+      ${[...h.list].reverse().map(x=>`<tr${x.skip?' style="opacity:.55"':""}><td>${esc(x.s.date?fmtDate(x.s.date):sessLabel(x.s))}</td><td class="${cls(x.me)}"><b>${brl(x.me)}</b></td><td class="${cls(x.r)}">${brl(x.r)}</td><td><span class="h2hb ${cls(x.me-x.r)}">${brl(x.me-x.r)}</span></td></tr>`).join("")}
       </tbody></table>
       <button class="h2hgo" data-prof="${esc(oid)}">Ver perfil de ${esc(sname(oid))} ›</button>
     </div>`).join("");
