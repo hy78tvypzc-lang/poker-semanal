@@ -152,6 +152,24 @@ select option{background:#123829;color:#f2efe6}
 .bd tbody tr:nth-child(even) td:first-child{background:#112f24}
 .bd td.p{color:#5fd38a;font-weight:700;font-size:15px}
 .bd td.n{color:#f06a5f;font-weight:700;font-size:15px}
+.bd tbody td.p{background:rgba(95,211,138,.09)!important}.bd tbody td.n{background:rgba(242,121,109,.08)!important}.bd td.z{color:rgba(255,255,255,.2)}
+.board-wrap{border-radius:16px}.bd tfoot td{background:#16503c!important;font-weight:800}
+.rcb{flex:1;min-width:240px}
+.rc-hero{display:flex;align-items:center;gap:12px;padding:14px;border-radius:16px;cursor:pointer;margin-bottom:4px}
+.rc-hero.pos{background:linear-gradient(135deg,rgba(95,211,138,.2),rgba(95,211,138,.04));border:1px solid rgba(95,211,138,.3)}
+.rc-hero.neg{background:linear-gradient(135deg,rgba(242,121,109,.2),rgba(242,121,109,.04));border:1px solid rgba(242,121,109,.3)}
+.rc-t{flex:1;min-width:0}.rc-m{font-weight:800;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rc-v{font-weight:900;font-size:19px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rc-row{display:flex;align-items:center;gap:9px;padding:9px 6px;border-top:1px solid rgba(255,255,255,.06);cursor:pointer;font-size:13.5px}.rc-row:nth-of-type(2){border-top:0}
+.rc-row .rc-t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rc-md{font-size:15px}.rc-sv{font-weight:800;white-space:nowrap}
+.sqg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+@media (min-width:700px){.sqg{grid-template-columns:repeat(4,1fr)}}
+.sq-card{padding:12px;border-radius:16px;cursor:pointer;border:1px solid rgba(255,255,255,.07);background:rgba(0,0,0,.18);min-width:0}
+.sq-card.pos:not(.none){background:linear-gradient(160deg,rgba(95,211,138,.16),rgba(0,0,0,.12))}.sq-card.neg:not(.none){background:linear-gradient(160deg,rgba(242,121,109,.16),rgba(0,0,0,.12))}.sq-card.none{cursor:default;opacity:.65}
+.sq-k{font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;font-weight:700;color:var(--muted);line-height:1.3;min-height:27px}
+.sq-n{font-size:28px;font-weight:900;margin-top:6px;line-height:1}.sq-n small{font-size:12px;font-weight:600;color:var(--muted);margin-left:5px}
+.sq-card.pos .sq-n{color:var(--pos)}.sq-card.neg .sq-n{color:var(--neg)}
+.sq-p{display:flex;align-items:center;gap:7px;margin-top:10px;min-width:0}.sq-av{display:inline-flex;flex:0 0 auto}.sq-nm{font-weight:600;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bd td.z{color:#6f8f7d;text-align:center;font-size:20px;line-height:1}
 .bd td small{display:block;color:#7f9c8b;font-weight:500;font-size:11px}
 .bd tfoot td{position:sticky;bottom:0;background:#16503c!important;border-bottom:0;font-weight:800}
@@ -399,6 +417,39 @@ header,nav,main,.banner{position:relative;z-index:1}
   100%{opacity:var(--op);transform:translate(0,0) rotate(var(--r1)) rotateY(calc(var(--fl)*360deg)) scale(1)}}
 #cardRain{perspective:900px}
 @media (prefers-reduced-motion:reduce){.rc{animation:none;opacity:var(--op)}}
+.pzt{width:100%;border-collapse:collapse;font-size:13px}.pzt th{font-size:10px;letter-spacing:.5px;text-transform:uppercase;color:#9fb8a8;font-weight:700;padding:4px 3px 8px;text-align:center}.pzt td{padding:7px 3px;border-top:1px solid rgba(255,255,255,.06);text-align:center;white-space:nowrap}.pzt td:first-child,.pzt th:first-child{text-align:left}.pzt tr[data-prof]{cursor:pointer}
+.pzn{display:inline-flex;align-items:center;gap:7px;font-weight:600}
+.pzl{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid rgba(255,255,255,.06);font-size:13px}.pzl:first-child{border-top:0}.pzd{color:#8a867b;font-size:11.5px;width:38px;flex:0 0 auto}.pzw{flex:1;min-width:0}
+.prv{font-size:11.5px;color:#e8c068;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pvc{border:1px solid rgba(217,178,90,.4)!important;box-shadow:inset 0 0 0 999px rgba(217,178,90,.07)}
+.pvh{font-size:11px;letter-spacing:1.5px;font-weight:800;color:#e8c068;text-transform:uppercase;margin:14px 0 6px}
+.pvr{display:flex;align-items:center;gap:10px;padding:7px 0;font-size:13.5px}.pvr+.pvr{border-top:1px solid rgba(255,255,255,.06)}.pvr .t{flex:1;min-width:0}
+.chinfo{margin-top:12px;border-top:1px solid rgba(255,255,255,.08);padding-top:12px}
+.chi-h{font-size:11px;letter-spacing:1.3px;text-transform:uppercase;font-weight:800;color:#e8c068;margin-bottom:6px}
+.chi-r{display:flex;align-items:center;gap:8px;padding:6px 4px;font-size:13.5px;border-radius:10px}.chi-r.on{background:rgba(217,178,90,.12)}
+.chi-k{width:22px;color:var(--muted);font-weight:700;font-size:12px}
+.chi-n{flex:1;min-width:0;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chi-d{font-size:11px;color:var(--muted);white-space:nowrap}
+.chi-r b{min-width:88px;text-align:right;font-variant-numeric:tabular-nums}
+.pxbig{margin:16px 0 12px;padding:14px;border-radius:14px;background:rgba(0,0,0,.25);border:1px dashed rgba(217,178,90,.5);font:700 17px ui-monospace,Menlo,monospace;word-break:break-all;-webkit-user-select:all;user-select:all;color:#f6efdc}
+.pxsh{margin-top:14px;padding:12px 14px;border-radius:14px;background:rgba(0,0,0,.16);border:1px solid rgba(255,255,255,.06)}
+.pxs-r{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid rgba(255,255,255,.06)}
+.pxs-t{flex:1;min-width:0;display:flex;flex-direction:column}.pxs-t b{font-size:14px}.pxs-t span{font:12px ui-monospace,Menlo,monospace;color:#cfe0d6;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.share .btn.wa{display:none!important}.share #waCopy{flex:1;width:100%}.pxs-c{flex:0 0 auto;width:auto!important;margin:0!important;padding:9px 16px;font-size:13.5px}
+.pxs-b{flex:0 0 auto;background:#25d366;color:#fff;border-radius:999px;padding:8px 14px;font:700 13px Inter;text-decoration:none}
+.rvr,.rvc{cursor:pointer}
+.rvface{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:16px 0 14px}
+.rvside{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;cursor:pointer}
+.rvsn{font-weight:800;font-size:15px;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rvbig{text-align:center;flex:0 0 auto}.rvbig>div:first-child{font-weight:900;font-size:38px;line-height:1;font-variant-numeric:tabular-nums}.rvbig i{font-style:normal;color:#8a867b;font-size:20px;margin:0 8px;vertical-align:6px}
+.rvr{display:flex;align-items:center;gap:8px;padding:10px 0;border-top:1px solid rgba(255,255,255,.06)}.rvr:first-child{border-top:0}
+.rvn{flex:1;min-width:0;font-weight:600;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rvn.r{text-align:right}
+.rvs{font-weight:800;font-size:17px;white-space:nowrap;font-variant-numeric:tabular-nums}.rvs .x{color:#8a867b;font-weight:600;margin:0 5px;font-size:13px}
+.rvc{font-size:11px;color:#8a867b;text-align:center;margin-top:-4px;padding-bottom:4px}
+.achs{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.ach{border-radius:14px;padding:10px 6px 9px;text-align:center;background:var(--chip);border:1px solid rgba(255,255,255,.05)}
+.ach i{display:block;font-style:normal;font-size:24px;line-height:1.1}.ach b{display:block;font-size:12px;margin-top:5px;line-height:1.2}.ach span{display:block;font-size:10.5px;color:#9fb8a8;margin-top:3px;line-height:1.25}
+.ach.on{background:rgba(217,178,90,.13);border-color:rgba(217,178,90,.4)}.ach.off{opacity:.38}.ach.off i{filter:grayscale(1)}
 .stsel{position:sticky;top:8px;z-index:5;display:flex;gap:4px;padding:5px;margin-bottom:14px;border-radius:16px;background:rgba(10,31,23,.92);border:1px solid rgba(217,178,90,.18);box-shadow:0 10px 24px rgba(0,0,0,.45);backdrop-filter:blur(8px)}
 .stsel button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;border:0;border-radius:12px;padding:9px 4px 8px;background:transparent;color:#9fb8a8;font:700 13px Inter;cursor:pointer;transition:background .2s,color .2s}
 .stsel button span{font-size:17px;line-height:1;filter:grayscale(1) opacity(.7)}
@@ -567,6 +618,29 @@ body.sidenav{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 body.sidenav #fab{bottom:calc(22px + env(safe-area-inset-bottom))}
 @media (min-width:1100px){body.sidenav{padding-left:272px}body.sidenav nav.appnav{transform:none!important}body.sidenav #navBtn,body.sidenav #navScrim{display:none}}
 header #sub,header .tag-t{display:none!important}
+.jhead2{margin:8px 0 2px}.jhead2 .jt{font-family:'DM Serif Display',serif;font-size:25px;line-height:1.15}
+.jchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.jc{font-size:11.5px;font-weight:600;color:#cfe0d6;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:4px 9px;white-space:nowrap}
+.podium{display:grid;grid-template-columns:1fr 1.2fr 1fr;align-items:end;gap:8px;margin:20px 0 4px}
+.pd{display:flex;flex-direction:column;align-items:center;text-align:center;cursor:pointer;min-width:0}
+.pd-av{position:relative;display:inline-flex}.pd-m{position:absolute;right:-6px;bottom:-4px;font-size:20px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+.pd-n{font-weight:700;font-size:13.5px;margin-top:7px;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pd-v{font-weight:800;font-size:13.5px;margin-top:1px;white-space:nowrap}
+.pd-b{width:100%;margin-top:8px;border-radius:12px 12px 4px 4px;background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);border-bottom:0;display:flex;justify-content:center;padding-top:7px;font-weight:800;color:#9fb8a8;font-size:13px;height:30px}
+.pd.p1 .pd-b{height:62px;background:linear-gradient(180deg,rgba(226,189,100,.38),rgba(226,189,100,.05));border-color:rgba(226,189,100,.5);color:#f3d27a;font-size:15px}.pd.p2 .pd-b{height:44px}
+.pd.p1 .pd-n{font-size:15.5px}.pd.p1 .pd-v{font-size:16px}
+.rk-bi{margin-left:6px;font-size:10.5px;font-weight:700;color:#9fb8a8;background:rgba(255,255,255,.07);border-radius:999px;padding:1px 6px;vertical-align:2px}
+.jnote{margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(0,0,0,.18);border:1px dashed rgba(255,255,255,.14);font-size:13px;line-height:1.45;color:#dce8e0}
+.jact{display:flex;gap:8px;margin-top:12px}.jact .btn{margin:0;width:auto}.jact .btn.gold{flex:1;min-width:0}.jact .sm{flex:0 0 auto;padding-left:13px;padding-right:13px;font-size:13px}
+.gmon{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;font-weight:800;color:#e8c068;margin:16px 2px 8px}.gmon:first-child{margin-top:2px}
+.gl.v2{gap:12px;padding:10px 12px;margin-bottom:8px;border-radius:14px}
+.gl.v2 .gd{flex:0 0 auto;width:42px;text-align:center;line-height:1;border-right:1px solid rgba(255,255,255,.09);padding-right:10px}
+.gl.v2 .gd span{display:block;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}.gl.v2 .gd b{display:block;font-size:22px;font-weight:800;color:#f6efdc;margin-top:4px}
+.gl.v2 .gm{flex:1;min-width:0}
+.gw{display:flex;align-items:center;gap:6px;font-size:14.5px;min-width:0}.gwk{font-size:13px}.gw em{font-style:normal;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.gwv{font-weight:800;font-size:13.5px;margin-left:auto;white-space:nowrap}
+.gs{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:11.5px;color:var(--muted);min-width:0}
+.stk{display:inline-flex;padding-left:5px;flex:0 0 auto}.stk .av{margin-left:-6px;box-shadow:0 0 0 2px #14301f!important;border:0!important}
+.gmore{font-weight:700;color:#cfe0d6}.gsx{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.quitbtn.low{margin:4px auto 14px;background:transparent;border-color:rgba(217,178,90,.22);color:#c9b47c;font-weight:600}
 .quitbtn{display:block;margin:-4px auto 12px;border:1px solid rgba(217,178,90,.3);background:rgba(0,0,0,.22);color:#e9c46a;border-radius:999px;padding:8px 14px;font:700 12.5px Inter;cursor:pointer}
 .quitbtn.arm{background:#e9c46a;color:#1d1a10}.quitbtn:disabled{opacity:.6}
 /* ===== aba Regras ===== */
@@ -702,6 +776,50 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
   .entry{grid-template-columns:auto 1fr 120px;}
   .hide-sm{display:none}
 }
+/* ===== redesenho ranking, perfil e regras ===== */
+#tiles{display:block}
+.spot{display:flex;align-items:center;gap:16px;padding:16px;border-radius:18px;cursor:pointer;background:linear-gradient(135deg,rgba(226,189,100,.2),rgba(226,189,100,.04) 60%);border:1px solid rgba(226,189,100,.35)}
+.sp-av{position:relative;display:inline-flex}.sp-c{position:absolute;top:-14px;left:50%;transform:translateX(-50%) rotate(-8deg);font-size:22px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+.sp-t{flex:1;min-width:0}.sp-k{font-size:10.5px;letter-spacing:1.6px;font-weight:800;color:#e8c068}
+.sp-n{font-size:22px;font-weight:800;letter-spacing:-.5px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sp-v{font-size:20px;font-weight:800;margin-top:2px}.sp-s{font-size:12px;color:var(--muted);margin-top:2px}
+.minis{margin-top:10px;display:grid;gap:8px}
+.mini{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:14px;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.06);cursor:pointer}
+.mi-t{flex:1;min-width:0}.mi-k{font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.mi-n{font-weight:700;font-size:15px;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mi-r{text-align:right;flex:0 0 auto}.mi-r>div:first-child{font-weight:800;font-size:15px}.mi-c{font-size:11px;color:var(--muted);margin-top:1px}
+@media (min-width:700px){.minis{grid-template-columns:repeat(3,1fr)}}
+.rkpod{margin:30px 0 10px}.pd-crown{position:absolute;top:-22px;left:50%;transform:translateX(-50%) rotate(-8deg);font-size:26px;z-index:2;filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}.pd-s{font-size:11px;color:var(--muted);margin-top:1px}.pd-mv{margin-top:3px;min-height:14px}
+.pfh{display:flex;flex-direction:column;align-items:center;text-align:center;padding:8px 0 18px;margin-bottom:14px;border-bottom:1px solid rgba(255,255,255,.07)}
+.pfn{font-size:28px;font-weight:800;letter-spacing:-.7px;margin-top:12px;line-height:1.1}
+.pfr{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;color:#e8c068;background:rgba(217,178,90,.12);border:1px solid rgba(217,178,90,.3);border-radius:999px;padding:4px 10px}
+.pfv{font-size:30px;font-weight:900;letter-spacing:-.6px;margin-top:8px}
+#profBody .tiles{grid-template-columns:1fr 1fr}#profBody .tiles .tile:last-child:nth-child(odd){grid-column:1/-1}
+.rg-ch{border:1px solid rgba(255,255,255,.07)!important;border-radius:16px;background:rgba(0,0,0,.16);padding:0 14px!important;margin-top:8px}
+.rg-ch[open]{background:rgba(0,0,0,.24);border-color:rgba(217,178,90,.3)!important}
+.rg-ch summary{padding:13px 26px 13px 0}
+header svg.logo{display:none!important}
+/* ===== visual moderno ===== */
+.card h2,.board .bt,.ph,.mc-date,.jt,.jhead2 .jt,.hero .hn{font-family:Inter,system-ui,sans-serif!important;font-weight:800!important;letter-spacing:-.4px}
+.card h2{font-size:18px;margin:0 0 14px;display:flex;align-items:center;gap:9px}
+.card h2::before{content:"";flex:0 0 auto;width:4px;height:17px;border-radius:3px;background:linear-gradient(180deg,#f3d27a,#c9a24a)}
+.ph{font-size:16px;margin:24px 0 10px}.jhead2 .jt{font-size:22px}.board .bt{font-size:18px}
+#profBody [style*="DM Serif"],#seatBody [style*="DM Serif"]{font-family:Inter,system-ui,sans-serif!important;font-weight:800!important;letter-spacing:-.6px}
+.card{border-radius:22px;padding:18px;background:linear-gradient(180deg,rgba(30,78,58,.97),rgba(17,50,37,.97));border:1px solid rgba(255,255,255,.07);box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.07)}
+.tile{border-radius:16px;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.06)}
+.tile .k,.rk-h,.rk-wait-h{letter-spacing:1.2px;font-weight:700}
+.btn{border-radius:14px;font-weight:700}
+.btn.gold{background:linear-gradient(180deg,#eccb74,#c9a24a);box-shadow:0 6px 18px rgba(217,178,90,.22)}
+.btn.ghost{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1)}
+input,select,textarea{border-radius:12px!important}
+.prow{padding:12px 6px;border-bottom:1px solid rgba(255,255,255,.06)}
+.prow .av{width:52px!important;height:52px!important}
+.prow .nm{font-size:16px;font-weight:700;line-height:1.2}
+.prow .sal{font-size:15.5px}
+.rk{border-radius:14px;background:rgba(0,0,0,.16);border-color:rgba(255,255,255,.05)}
+.streak{border-radius:16px}
+.seasons button,.seg button{border-radius:999px}
+.stsel{border-radius:18px}.stsel button{border-radius:13px}
 </style>
 </head>
 <body>
@@ -724,6 +842,7 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
 <button id="fab" aria-label="Registrar novo jogo">+</button>
 <main>
   <section id="tab-ranking">
+    <div class="card pvc hidden" id="previa"></div>
     <div class="card"><h2>Visão geral</h2><div class="tiles" id="tiles"></div></div>
     <div class="card"><h2 id="rankTitle">Ranking geral</h2><div class="seasons" id="seasons"></div><div id="champ"></div><p class="muted" id="rankSub" style="margin:-2px 0 4px"></p><div id="rankTable"></div></div>
   </section>
@@ -734,6 +853,7 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
       <button data-st="graf"><span>📈</span>Gráfico</button>
       <button data-st="freq"><span>📅</span>Frequência</button>
       <button data-st="rec"><span>🏆</span>Recordes</button>
+      <button data-st="prem"><span>🃏</span>Prêmios</button>
     </div>
     <div class="stpane" data-pane="tab">
     <div class="board">
@@ -748,7 +868,7 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
     </div>
     </div>
     <div class="stpane hidden" data-pane="graf">
-    <div class="card"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap"><div><h2>Saldo acumulado</h2><p class="muted" style="margin:-6px 0 10px">Quanto cada um ganhou ou perdeu no total, noite a noite (R$).</p></div>
+    <div class="card"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap"><div><h2>Saldo acumulado</h2><p class="muted" style="margin:-6px 0 10px">Cada linha é o saldo total de uma pessoa: sobe quando ela ganha numa noite e desce quando perde. Acima da linha do zero = no lucro.</p></div>
       <div class="seg light"><button data-cf="freq" class="on">Frequentes</button><button data-cf="all">Todos</button></div></div><div id="chart"></div></div>
     <div class="card"><h2>Jogadores</h2><div id="chartList"></div></div>
     </div>
@@ -758,6 +878,11 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
     </div>
     <div class="stpane hidden" data-pane="rec">
     <div class="card"><h2>Recordes de uma noite</h2><div id="records"></div></div>
+    <div class="card"><h2>Rivalidades</h2><div id="rivals"></div></div>
+    </div>
+    <div class="stpane hidden" data-pane="prem">
+    <div class="card"><h2>Mãos premiadas</h2><div id="premios"></div></div>
+    <div class="card"><h2>Histórico</h2><div id="premiosLog"></div></div>
     </div>
   </section>
 
@@ -783,13 +908,13 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
   </section>
   <section id="tab-regras" class="hidden">
     <div class="card rg"><h2>Regulamento da Mesa Semanal de Poker</h2>
-      <p class="muted" style="margin:-2px 0 12px">32 artigos em 7 capítulos · versão de 02/12/2026</p>
-<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO I</span><span class="rg-t">DAS DISPOSIÇÕES GERAIS</span></summary><div class="rg-b">
+      <p class="muted" style="margin:-2px 0 12px">32 artigos em 7 capítulos · versão de 08/12/2026</p>
+<details class="rg-ch"><summary><span class="rg-n">CAPÍTULO I</span><span class="rg-t">DAS DISPOSIÇÕES GERAIS</span></summary><div class="rg-b">
 <p class="rg-art"><b>Art. 1º</b> O presente Regulamento disciplina a realização das partidas de Texas Hold'em da Mesa Semanal de Poker ("Mesa"), bem como os direitos e deveres de seus participantes.</p>
 <p class="rg-art"><b>Art. 2º</b> São membros da Mesa os jogadores que a frequentam com habitualidade, cuja relação será mantida no sítio eletrônico oficial da Mesa ("Site").</p>
 <p class="rg-art"><b>Art. 3º</b> A partida somente será realizada se contar com, no mínimo, 4 (quatro) jogadores.</p>
 </div></details>
-<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO II</span><span class="rg-t">DO BUY-IN, DAS FICHAS E DA RECOMPRA</span></summary><div class="rg-b">
+<details class="rg-ch"><summary><span class="rg-n">CAPÍTULO II</span><span class="rg-t">DO BUY-IN, DAS FICHAS E DA RECOMPRA</span></summary><div class="rg-b">
 <p class="rg-art"><b>Art. 4º</b> Cada buy-in corresponde a 500 (quinhentas) fichas, cujo valor em moeda corrente será fixado, antes do início da partida, em R$ 25,00 (vinte e cinco reais) ou R$ 50,00 (cinquenta reais), vedada a adoção de valor diverso.</p>
 <p class="rg-art"><b>Art. 5º</b> As fichas terão os valores nominais de 5 (cinco), 10 (dez), 25 (vinte e cinco), 50 (cinquenta) e 100 (cem), nas cores vermelha, azul, verde, azul-clara e preta, respectivamente.</p>
 <p class="rg-par"><b>§ 1º</b> Cada buy-in será composto por 10 (dez) fichas de 5, 10 (dez) fichas de 10, 6 (seis) fichas de 25 e 4 (quatro) fichas de 50, totalizando 500 (quinhentas) fichas.</p>
@@ -801,7 +926,7 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
 <p class="rg-par"><b>§ 2º</b> É vedada a aquisição de novo buy-in por jogador que não tenha esgotado suas fichas (add-on).</p>
 <p class="rg-art"><b>Art. 7º</b> As fichas deverão permanecer à vista sobre a mesa, sendo vedado retirá-las da vista de todos os presentes.</p>
 </div></details>
-<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO III</span><span class="rg-t">DA ESTRUTURA DO JOGO</span></summary><div class="rg-b">
+<details class="rg-ch"><summary><span class="rg-n">CAPÍTULO III</span><span class="rg-t">DA ESTRUTURA DO JOGO</span></summary><div class="rg-b">
 <p class="rg-art"><b>Art. 8º</b> Adota-se a modalidade Texas Hold'em No Limit, em formato de cash game.</p>
 <p class="rg-par"><b>Parágrafo único.</b> Presentes, no mínimo, 9 (nove) jogadores, faculta-se a realização de partida em formato de torneio, mediante deliberação da maioria dos participantes da mesa, não sendo sua adoção obrigatória e observados os valores de buy-in previstos no art. 4º.</p>
 <p class="rg-art"><b>Art. 9º</b> Os blinds serão de 5 (cinco) fichas, o small blind, e de 10 (dez) fichas, o big blind.</p>
@@ -826,7 +951,7 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
 <p class="rg-par"><b>§ 1º</b> O jogador que desejar ou necessitar ir embora poderá deixar a partida a qualquer tempo, procedendo à contagem imediata de suas fichas, cujo resultado será considerado definitivo.</p>
 <p class="rg-par"><b>§ 2º</b> O jogador que se retirar na forma do § 1º não poderá retornar à mesma partida.</p>
 </div></details>
-<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO IV</span><span class="rg-t">DA CONDUTA NA MESA</span></summary><div class="rg-b">
+<details class="rg-ch"><summary><span class="rg-n">CAPÍTULO IV</span><span class="rg-t">DA CONDUTA NA MESA</span></summary><div class="rg-b">
 <p class="rg-art"><b>Art. 14.</b> Cada jogador deverá agir exclusivamente em sua vez.</p>
 <p class="rg-par"><b>§ 1º</b> A ação fora de vez sujeitará o infrator a fold compulsório da mão, sem qualquer sanção pecuniária.</p>
 <p class="rg-par"><b>§ 2º</b> Estando ausente da mesa, quando chegada sua vez de agir, o jogador que participe da mão, considerar-se-á por ele efetuada a passagem (check) automática ou, havendo aposta a pagar, a desistência (fold).</p>
@@ -850,11 +975,11 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
 <p class="rg-inc">III – royal flush: 150 (cento e cinquenta) fichas.</p>
 <p class="rg-par"><b>Parágrafo único.</b> Somente fará jus ao prêmio o jogador que vencer a mão, não sendo devido àquele que, embora possua a combinação, não a vença.</p>
 </div></details>
-<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO V</span><span class="rg-t">DO PAGAMENTO</span></summary><div class="rg-b">
+<details class="rg-ch"><summary><span class="rg-n">CAPÍTULO V</span><span class="rg-t">DO PAGAMENTO</span></summary><div class="rg-b">
 <p class="rg-art"><b>Art. 22.</b> Os pagamentos decorrentes de cada partida observarão, obrigatoriamente, as transferências indicadas pelo Site.</p>
 <p class="rg-art"><b>Art. 23.</b> O jogador inadimplente por 45 (quarenta e cinco) dias ou mais, contados da data da partida, ficará impedido de participar de novas partidas até a quitação integral do débito.</p>
 </div></details>
-<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO VI</span><span class="rg-t">DO RANKING E DAS TEMPORADAS</span></summary><div class="rg-b">
+<details class="rg-ch"><summary><span class="rg-n">CAPÍTULO VI</span><span class="rg-t">DO RANKING E DAS TEMPORADAS</span></summary><div class="rg-b">
 <p class="rg-art"><b>Art. 24.</b> Integram o ranking exclusivamente as partidas da mesa semanal, assim registradas no Site.</p>
 <p class="rg-par"><b>§ 1º</b> As partidas realizadas fora da mesa semanal serão registradas, sem cômputo para fins de ranking.</p>
 <p class="rg-par"><b>§ 2º</b> Somente os membros da Mesa integram o ranking, dele não participando os convidados.</p>
@@ -869,7 +994,7 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
 <p class="rg-par"><b>Parágrafo único.</b> O ranking geral corresponde ao somatório de todas as temporadas.</p>
 <p class="rg-art"><b>Art. 28.</b> Em caso de empate, aplicar-se-ão, sucessivamente, os seguintes critérios: I – confronto direto; II – maior número de vitórias no período; III – melhor resultado em partida única.</p>
 </div></details>
-<details class="rg-ch" open><summary><span class="rg-n">CAPÍTULO VII</span><span class="rg-t">DAS DISPOSIÇÕES FINAIS</span></summary><div class="rg-b">
+<details class="rg-ch"><summary><span class="rg-n">CAPÍTULO VII</span><span class="rg-t">DAS DISPOSIÇÕES FINAIS</span></summary><div class="rg-b">
 <p class="rg-art"><b>Art. 29.</b> Os casos omissos serão resolvidos por deliberação da maioria dos jogadores presentes.</p>
 <p class="rg-par"><b>Parágrafo único.</b> A decisão proferida na forma do caput constituirá precedente, de observância obrigatória nos casos futuros análogos, salvo revisão por deliberação da maioria dos membros da Mesa.</p>
 <p class="rg-art"><b>Art. 30.</b> Havendo empate nas deliberações por maioria previstas neste Regulamento, o voto de desempate caberá ao anfitrião da partida, assim entendido o responsável pelo local em que ela se realiza.</p>
@@ -880,7 +1005,6 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
   </section>
   <section id="tab-sessoes" class="hidden">
     <button class="btn gold novabtn" id="novaBtn">+ Registrar novo jogo</button>
-    <button class="quitbtn" id="quitBtn">✓ Marcar todas as dívidas até hoje como pagas</button>
   <div id="novaBox" class="hidden">
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center"><h2 id="formTitle" style="margin:0">Novo jogo</h2><button class="iconbtn light" id="closeForm" aria-label="Fechar" style="width:36px;height:36px;font-size:16px">✕</button></div><div style="height:12px"></div>
@@ -906,6 +1030,7 @@ header .tag .tag-t{flex-basis:100%;text-align:center;margin-top:7px}
   </div>
     <div class="card" id="mesaCard"><div id="mesaBox"></div></div>
     <div class="card"><h2>Todos os jogos</h2><div id="sessList"></div></div>
+    <button class="quitbtn low" id="quitBtn">✓ Marcar todas as dívidas até hoje como pagas</button>
     <details class="card cfgbox" id="cfgBox">
       <summary><h2 style="margin:0">Jogadores e convidados</h2><span class="muted" style="font-size:12.5px">quem é frequente, quem é convidado, valores da mesa</span></summary>
       <p class="muted" style="font-size:12.5px;margin:12px 0 10px">Frequentes entram no ranking, recordes e frequência. Convidados aparecem nos jogos, mas não contam nas estatísticas. Toque em <b>↓ convidado</b> ou <b>↑ frequente</b> pra trocar.</p>
@@ -1044,7 +1169,7 @@ function computeStats(filt){
 function render(){
   const {list,ses}=computeStats();
   const sf=seasonFilter();const rk=sf?computeStats(sf):{list,ses};
-  renderTiles(list,ses);renderSeasons(ses);renderRank(rk.list,rk.ses);renderRecords(ses);renderChart(list,ses);renderFreq(list,ses);renderHist(list,ses);renderSessions();renderPlayers();renderEntries();
+  renderTiles(list,ses);renderSeasons(ses);renderRank(rk.list,rk.ses);renderRecords(ses);renderPremios();renderRivals(ses);renderPrevia(ses);pixLink();renderChart(list,ses);renderFreq(list,ses);renderHist(list,ses);renderSessions();renderPlayers();renderEntries();
   if(!S._firstAnim&&S.sessions.length&&S.players.length){S._firstAnim=1;setTimeout(checkRecordOnLoad,2600);setTimeout(()=>{stagger("#rankTable .prow");moveInk()},30)}
   if(S.profile)renderProfile();
   if(S.game)renderGame();
@@ -1061,12 +1186,13 @@ function renderTiles(list,ses){
   const reg3=played.filter(p=>p.n>=3).sort((a,b)=>b.wins/b.n-a.wins/a.n||b.n-a.n)[0];
   const tile=(k,id,val,vcls,cap)=>`<div class="tile vt"><div class="k">${k}</div>
     ${id?`<div class="vt-p">${avatar(id,38)}<span class="vt-n">${nm(id)}</span></div><div class="vt-v ${vcls}">${val}</div><div class="vt-c">${cap}</div>`:`<div class="vt-c" style="margin-top:8px">${cap}</div>`}</div>`;
-  $("tiles").innerHTML=[
-    tile("Líder geral",leader&&leader.id,leader?brl(leader.total):"",leader?cls(leader.total):"","saldo total"),
-    tile("Em alta",hot&&hot[0],hot?brl(hot[1]):"",hot?cls(hot[1]):"",`nos últimos ${last3.length} jogos`),
-    tile("Último jogo",w&&w.playerId,w?brl(resultOf(w)):"",w?cls(resultOf(w)):"",`venceu em ${esc(sessLabel(ls)).slice(0,5)}`),
-    tile("Mais regular",reg3&&reg3.id,reg3?Math.round(reg3.wins/reg3.n*100)+"%":"","pos",reg3?`no lucro (${reg3.wins} de ${reg3.n})`:"precisa de 3+ jogos"),
-  ].join("");
+  const mini=(k,id,val,vcls,cap)=>`<div class="mini" ${id?`data-prof="${esc(id)}"`:""}>${id?avatar(id,38):""}<div class="mi-t"><div class="mi-k">${k}</div><div class="mi-n">${id?nm(id):cap}</div></div>${id?`<div class="mi-r"><div class="${vcls}">${val}</div><div class="mi-c">${cap}</div></div>`:""}</div>`;
+  $("tiles").innerHTML=(leader?`<div class="spot" data-prof="${esc(leader.id)}"><div class="sp-av">${avatar(leader.id,72)}<span class="sp-c">👑</span></div><div class="sp-t"><div class="sp-k">LÍDER GERAL</div><div class="sp-n">${nm(leader.id)}</div><div class="sp-v ${cls(leader.total)}">${brl(leader.total)}</div><div class="sp-s">${leader.n} jogos · ${leader.wins}V · ${leader.losses}D</div></div></div>`:"")
+    +`<div class="minis">${[
+    mini("Em alta",hot&&hot[0],hot?brl(hot[1]):"",hot?cls(hot[1]):"",`últimos ${last3.length} jogos`),
+    mini("Último jogo",w&&w.playerId,w?brl(resultOf(w)):"",w?cls(resultOf(w)):"",`venceu em ${esc(sessLabel(ls)).slice(0,5)}`),
+    mini("Mais regular",reg3&&reg3.id,reg3?Math.round(reg3.wins/reg3.n*100)+"%":"","pos",reg3?`no lucro (${reg3.wins} de ${reg3.n})`:"precisa de 3+ jogos"),
+  ].join("")}</div>`;
 }
 const MOS=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
 const qOf=d=>{const [y,mo]=d.split("-");return y+"-T"+Math.ceil(+mo/3)};
@@ -1101,14 +1227,17 @@ function renderRank(list,ses){
     return d>0?`<span class="mv up">▲${d}</span>`:d<0?`<span class="mv dn">▼${-d}</span>`:`<span class="mv eq">–</span>`};
   const waitHTML=wait.length?`<div class="rk-wait"><div class="rk-wait-h">Ainda sem ${MIN_RANK} jogos</div>${wait.map(p=>`<span class="rk-w" data-prof="${esc(p.id)}">${avatar(p.id,26)}${esc(sname(p.id))} <b>${p.n}/${MIN_RANK}</b></span>`).join("")}</div>`:"";
   if(!rows.length){$("rankTable").innerHTML=`<div class="empty">${ses.length?`Ninguém tem ${MIN_RANK} jogos ainda${S.season?" nessa temporada":""}.`:"O saldo aparece depois da primeira sessão."}</div>`+waitHTML;return}
-  const shown=S.showAll?rows:rows.slice(0,5);
-  $("rankTable").innerHTML=shown.map((p,i)=>`<div class="prow" data-prof="${esc(p.id)}">
-      <span class="pos-n">${i===0?'<span class="crown-a">👑</span>':i+1}${move(p.id,i+1)}</span>${p.streak>=3?`<span class="onfire">${avatar(p.id,64)}</span>`:avatar(p.id,64)}
+  const p3=rows.slice(0,3),off=p3.length>=2?3:0;
+  const pdr=(p,pl)=>p?`<div class="pd p${pl}" data-prof="${esc(p.id)}"><div class="pd-av">${pl===1?'<span class="pd-crown">👑</span>':""}${avatar(p.id,pl===1?76:56)}<span class="pd-m">${["🥇","🥈","🥉"][pl-1]}</span></div><div class="pd-n">${esc(sname(p.id))}</div><div class="pd-v ${cls(p.total)}">${brl(p.total)}</div><div class="pd-s">${p.n} jogos · ${p.wins}V</div><div class="pd-mv">${move(p.id,pl)}</div><div class="pd-b">${pl}º</div></div>`:`<div></div>`;
+  const podH=off?`<div class="podium rkpod">${pdr(p3[1],2)}${pdr(p3[0],1)}${pdr(p3[2],3)}</div>`:"";
+  const shown=rows.slice(off,S.showAll?rows.length:off+5);
+  $("rankTable").innerHTML=podH+shown.map((p,i)=>`<div class="prow" data-prof="${esc(p.id)}">
+      <span class="pos-n">${i+off===0?'<span class="crown-a">👑</span>':i+off+1}${move(p.id,i+off+1)}</span>${p.streak>=3?`<span class="onfire">${avatar(p.id,64)}</span>`:avatar(p.id,64)}
       <div class="info"><div class="nm">${esc(p.name)}${fire(p)}</div>
         <div class="meta">${p.n} ${p.n===1?"jogo":"jogos"} · <b class="v">${p.wins}V</b> · <b class="d">${p.losses}D</b>${p.n-p.wins-p.losses?` · ${p.n-p.wins-p.losses}E`:""}</div></div>
       <div class="sal ${cls(p.total)}">${brl(p.total)}<div class="form5" title="últimos 5 jogos">${(()=>{const mine=ses.filter(x=>(x.entries||[]).some(e=>e.playerId===p.id)).slice(-5);return [...Array(5-mine.length).fill(null),...mine]})().map((x,k,arr)=>{const e=x?(x.entries||[]).find(e=>e.playerId===p.id):null;const r=e?resultOf(e):null;const t=r===null?"x":r>0?"w":r<0?"l":"e";
           return `<span class="f5 ${t}${k===arr.length-1?" last":""}" style="--j:${k}" title="${x?esc(sessLabel(x)):"ainda sem jogo"}">${F5ICON[t]}</span>`}).join("")}</div></div>
-    </div>`).join("")+(rows.length>5?`<button class="more" id="moreBtn">${S.showAll?"Mostrar só o top 5 ▴":`Ver todos os ${rows.length} jogadores ▾`}</button>`:"")+waitHTML+`<p class="muted" style="margin:10px 0 0">V = vitória (saiu no lucro) · D = derrota · E = empate. Bolinhas = últimos 5 jogos de cada um, do mais antigo pro mais recente (o maior é o último); cinza escuro = ainda não tem 5 jogos.</p>`;
+    </div>`).join("")+(rows.length>off+5?`<button class="more" id="moreBtn">${S.showAll?"Mostrar menos ▴":`Ver todos os ${rows.length} jogadores ▾`}</button>`:"")+waitHTML+`<p class="muted" style="margin:10px 0 0">V = vitória (saiu no lucro) · D = derrota · E = empate. Bolinhas = últimos 5 jogos de cada um, do mais antigo pro mais recente (o maior é o último); cinza escuro = ainda não tem 5 jogos.</p>`;
 }
 document.addEventListener("click",e=>{if(e.target&&e.target.id==="moreBtn"){S.showAll=!S.showAll;render()}});
 S.histDesc=true;S.unit="brl";
@@ -1168,6 +1297,8 @@ function renderChart(list,ses){
     g+=`<polyline class="ln" pathLength="1" points="${seg.join(" ")}" fill="none" stroke="${c}" stroke-width="${hl&&on?4:2.6}" stroke-linejoin="round" stroke-linecap="round" opacity="${on?1:.12}"/>`;
     if(on)s.pts.forEach((v,i)=>{const played=(ses[i].entries||[]).some(e=>e.playerId===s.p.id);if(played)g+=`<circle class="dt" style="--t:${(i/(n-1)).toFixed(3)}" cx="${x(i)}" cy="${y(v)}" r="${hl?4:2.8}" fill="#0f3324" stroke="${c}" stroke-width="2"/>`});
   });
+  g+=`<line id="chG" x1="${x(n-1)}" x2="${x(n-1)}" y1="${T-6}" y2="${H-B+4}" stroke="rgba(232,192,104,.75)" stroke-width="1.5" stroke-dasharray="4 4" pointer-events="none"/>`;
+  S.chX={x,n,W,L,PW,series,ses};
   // avatars no lado direito, sem sobrepor
   const lab=series.map(s=>({s,yy:y(s.last),ty:y(s.last)})).sort((a,b)=>a.ty-b.ty);
   for(let k=0;k<3;k++){for(let i=1;i<lab.length;i++)if(lab[i].yy<lab[i-1].yy+gap)lab[i].yy=lab[i-1].yy+gap;
@@ -1186,10 +1317,10 @@ function renderChart(list,ses){
       <text x="${ax+R+7}" y="${yy+12}" font-size="11" font-weight="700" fill="${s.last>0?"#5fd38a":s.last<0?"#f2796d":"#9fb8a8"}">${brl(s.last).replace("R$ ","")}</text>
     </g>`;
   });
-  el.innerHTML=`<div class="${S.drawChart?"draw":""}"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="display:block;max-width:100%" role="img" aria-label="Saldo acumulado em reais por jogador">${g}</svg></div>`;
+  el.innerHTML=`<div class="${S.drawChart?"draw":""}"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="display:block;max-width:100%" role="img" aria-label="Saldo acumulado em reais por jogador">${g}</svg></div><div class="chinfo" id="chInfo"></div>`;setTimeout(chartScrub,0);
   const hidden=allPs.length-ps.length;
   $("chartList").innerHTML=`<div class="plist">${ps.map(p=>`<span data-hl="${esc(p.id)}" style="cursor:pointer;${hl===p.id?`background:${pcolor(p.id)};color:#fff`:""}">${avatar(p.id,26)}${esc(p.name)}</span>`).join("")}</div>
-  <p class="muted" style="margin:10px 0 0">${hl?`Destacando <b>${esc(pname(hl))}</b>. Toque de novo para ver todos.`:"Toque numa foto ou num nome para destacar a linha da pessoa."}${hidden>0?`<br>Mostrando quem jogou ${MINN}+ noites; ${hidden} ${hidden===1?"jogador fica":"jogadores ficam"} em <b>Todos</b>.`:""} Todo mundo começa do zero.</p>`;
+  <p class="muted" style="margin:10px 0 0">${hl?`Destacando <b>${esc(pname(hl))}</b>. Toque de novo para ver todos.`:"<b>Toque ou arraste no gráfico</b> pra ver como estava o saldo de todo mundo depois de cada noite. Toque numa foto ou num nome pra destacar a linha da pessoa."}${hidden>0?`<br>Mostrando quem jogou ${MINN}+ noites; ${hidden} ${hidden===1?"jogador fica":"jogadores ficam"} em <b>Todos</b>.`:""} Todo mundo começa do zero.</p>`;
   el.querySelectorAll("[data-hl]").forEach(a=>a.onclick=()=>{S.hl=S.hl===a.dataset.hl?null:a.dataset.hl;render()});
   $("chartList").querySelectorAll("[data-hl]").forEach(a=>a.onclick=()=>{S.hl=S.hl===a.dataset.hl?null:a.dataset.hl;render()});
 }
@@ -1252,12 +1383,8 @@ function renderRecords(ses){
   const losses=all.filter(x=>x.v<0).sort((a,b)=>a.v-b.v).slice(0,3);
   const medal=["🥇","🥈","🥉"];
   const lbl=t=>`<div class="k" style="font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);font-weight:600;margin-bottom:6px">${t}</div>`;
-  const block=(title,arr,c,emptyTxt)=>`<div style="flex:1;min-width:240px">${lbl(title)}
-    ${arr.length?arr.map((x,i)=>`<div data-prof="${esc(x.pid)}" style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;margin-bottom:6px;background:${i===0?(c==="pos"?"rgba(95,211,138,.13)":"rgba(242,121,109,.13)"):"var(--chip)"}">
-      <span style="font-size:${i===0?22:17}px">${medal[i]}</span>
-      <div style="flex:1"><div style="font-weight:600">${esc(x.who)}${x.isNew?' '+NEWB:""}</div><div class="muted" style="font-size:12px">${esc(x.when)}</div></div>
-      <div class="${c}" style="font-weight:700;font-size:${i===0?18:15}px;font-variant-numeric:tabular-nums">${brl(x.v)}</div></div>`).join(""):`<div class="muted">${emptyTxt}</div>`}
-  </div>`;
+  const block=(title,arr,c,emptyTxt)=>`<div class="rcb">${lbl(title)}${arr.length?`<div class="rc-hero ${c}" data-prof="${esc(arr[0].pid)}">${avatar(arr[0].pid,54)}<div class="rc-t"><div class="rc-m">🥇 ${esc(arr[0].who)}${arr[0].isNew?' '+NEWB:""}</div><div class="muted" style="font-size:12px">${esc(arr[0].when)}</div></div><div class="rc-v ${c}">${brl(arr[0].v)}</div></div>${arr.slice(1).map((x,i)=>`<div class="rc-row" data-prof="${esc(x.pid)}"><span class="rc-md">${medal[i+1]}</span>${avatar(x.pid,28)}<div class="rc-t"><b>${esc(x.who)}</b>${x.isNew?' '+NEWB:""}<span class="muted"> · ${esc(x.when)}</span></div><span class="${c} rc-sv">${brl(x.v)}</span></div>`).join("")}`:`<div class="muted">${emptyTxt}</div>`}</div>`;
+
   const P=playerRuns(ses);S.runs=P;
   // quantas vezes cada um foi o 1º da noite (maior ganho) e o último (maior perda)
   const tb=s=>{const es=(s.entries||[]).map(e=>({id:e.playerId,r:resultOf(e)}));if(!es.length)return {top:[],bot:[]};const mx=Math.max(...es.map(x=>x.r)),mn=Math.min(...es.map(x=>x.r));
@@ -1275,16 +1402,14 @@ function renderRecords(ses){
       ${rest.map(([id,v],i)=>`<div data-prof="${esc(id)}" style="display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:12px;margin-top:6px;background:var(--chip);cursor:pointer"><span class="muted" style="width:16px;text-align:center;font-weight:700">${arr.filter(([,o])=>o[t]>v[t]).length+1}º</span>${avatar(id,28)}<span style="flex:1;font-weight:600">${esc(pname(id))}</span><span class="${c}" style="font-weight:700">${v[t]}×</span></div>`).join("")}
     </div>`};
   const sblock=(title,key,t,cur)=>{const b=bestRuns(P,t,cur);const c=t==="w"?"pos":"neg";const ok=b.len>=(cur?1:2);
-    return `<div style="flex:1;min-width:240px">${lbl(title)}
-    ${ok?`<div class="streak" data-streak="${key}" style="cursor:pointer;background:${c==="pos"?"rgba(95,211,138,.13)":"rgba(242,121,109,.13)"}"><span style="display:flex;flex:0 0 auto">${b.items.slice(0,4).map((x,i)=>`<span style="margin-left:${i?-12:0}px;position:relative;z-index:${10-i};display:inline-flex">${avatar(x.pid,40)}</span>`).join("")}</span>
-      <div style="flex:1;min-width:0"><div style="font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${b.items.map(x=>esc(pname(x.pid))).join(", ")}${b.items.some(x=>P[x.pid].seq[x.run.end].s.id===lastId)?' '+NEWB:""}</div><div class="muted" style="font-size:12px">${b.items.length>1?"empatados":esc(sessLabel(P[b.items[0].pid].seq[b.items[0].run.start].s))+" → "+(cur?"agora":esc(sessLabel(P[b.items[0].pid].seq[b.items[0].run.end].s)))}</div></div>
-      <div class="${c}" style="font-weight:800;font-size:18px;white-space:nowrap">${b.len}${t==="w"&&b.len>=3?" 🔥":""}</div><span class="muted" style="font-size:20px">›</span></div>`
-      :`<div class="muted" style="padding:6px 0">${cur?`Ninguém ${t==="w"?"ganhando":"perdendo"} em sequência agora.`:`Ninguém ${t==="w"?"ganhou":"perdeu"} 2 jogos seguidos ainda.`}</div>`}
-  </div>`};
+    return `<div class="sq-card ${c}${ok?"":" none"}" ${ok?`data-streak="${key}"`:""}><div class="sq-k">${title}</div>${ok?`<div class="sq-n">${b.len}<small>${b.len===1?"jogo":"seguidas"}</small>${t==="w"&&b.len>=3?" 🔥":""}</div><div class="sq-p"><span class="sq-av">${b.items.slice(0,3).map((x,i)=>`<span style="margin-left:${i?-10:0}px;z-index:${10-i};position:relative;display:inline-flex">${avatar(x.pid,26)}</span>`).join("")}</span><span class="sq-nm">${b.items.length>1?`${b.items.length} empatados`:esc(sname(b.items[0].pid))}</span></div>`:`<div class="muted" style="font-size:12px;margin-top:8px">${cur?"ninguém agora":"ninguém ainda"}</div>`}</div>`};
+
+  const vir=[];ses.forEach(s=>reg(s).forEach(e=>{const b=buyinsOf(e,s),v=resultOf(e);if(v>0&&b>=2)vir.push({who:pname(e.playerId),pid:e.playerId,v,b,when:`${b} buy-ins · ${sessLabel(s)}`,isNew:s.id===lastId})}));
+  vir.sort((a,b)=>b.b-a.b||b.v-a.v);
   $("records").innerHTML=`<div class="row" style="gap:16px">${block("Maiores vitórias",wins,"pos","Ninguém ganhou ainda.")}${block("Maiores derrotas",losses,"neg","Ninguém perdeu ainda.")}</div>
-  <div class="row" style="gap:16px;margin-top:10px">${sblock("Maior sequência de vitórias","bw","w",false)}${sblock("Maior sequência de derrotas","bl","l",false)}</div>
-  <div class="row" style="gap:16px;margin-top:10px">${sblock("Sequência atual de vitórias","cw","w",true)}${sblock("Sequência atual de derrotas","cl","l",true)}</div>
+  <div class="sqg">${sblock("Maior sequência de vitórias","bw","w",false)}${sblock("Maior sequência de derrotas","bl","l",false)}${sblock("Sequência atual de vitórias","cw","w",true)}${sblock("Sequência atual de derrotas","cl","l",true)}</div>
   <div class="row" style="gap:16px;margin-top:10px">${cblock("Mais vezes o maior ganhador da noite","w")}${cblock("Mais vezes o maior perdedor da noite","l")}</div>
+  <div class="row" style="gap:16px;margin-top:10px">${block("Maior virada (mais buy-ins e saiu no lucro)",vir.slice(0,3),"pos","Ninguém virou com 2+ buy-ins ainda.")}</div>
   <p class="muted" style="margin:6px 0 0">Toque numa sequência pra ver jogo a jogo. Conta só os jogos em que a pessoa jogou: faltar não quebra, empatar quebra.</p>`;
   document.querySelectorAll("[data-streak]").forEach(b=>b.onclick=()=>openStreak(b.dataset.streak));
 }
@@ -1363,23 +1488,22 @@ function renderSessions(){
   const chron=[...ses].reverse();
   const strip=chron.map(x=>{const d=dobj(x);return `<button class="dpill${x.id===s.id?" on":""}" data-sel="${esc(x.id)}"><span class="dw">${d?WD[d.getDay()]:"—"}</span><span class="dd">${d?String(d.getDate()).padStart(2,"0"):esc(x.label||"")}</span><span class="dm">${d?MO[d.getMonth()].slice(0,3):""}</span>${x.id===ses[0].id?'<i class="ndot"></i>':""}</button>`}).join("");
   const mxv=Math.max(...es.map(e=>Math.abs(resultOf(e))),1);const sum=es.reduce((t,e)=>t+resultOf(e),0);
-  const top=es[0];
+  const nBi=es.reduce((t,e)=>t+buyinsOf(e,s),0),pod=es.slice(0,3).filter(e=>resultOf(e)>0);
+  const pdc=(e,pl)=>e?`<div class="pd p${pl}" data-prof="${esc(e.playerId)}"><div class="pd-av">${avatar(e.playerId,pl===1?72:52)}<span class="pd-m">${["🥇","🥈","🥉"][pl-1]}</span></div><div class="pd-n">${esc(sname(e.playerId))}</div><div class="pd-v pos">${brl(resultOf(e))}</div><div class="pd-b">${pl}º</div></div>`:`<div></div>`;
   $("mesaBox").innerHTML=`
     <div class="dstrip" id="dstrip">${strip}</div>
-    <div class="jhead">
-      <div class="jt">${longDate(s)}${s.id===ses[0].id?' '+NEWB:""}</div>
-      <div class="js">${isFora(s)?FORA_TAG+" · ":""}${k} jogadores · buy-in ${brlPlain(sessVal(s))}</div>
-    </div>
+    <div class="jhead2"><div class="jt">${longDate(s)}${s.id===ses[0].id?' '+NEWB:""}</div>
+      <div class="jchips">${isFora(s)?FORA_TAG:""}<span class="jc">👥 ${k} jogadores</span><span class="jc">💵 buy-in ${brlPlain(sessVal(s))}</span><span class="jc">🪙 ${nBi} buy-ins</span><span class="jc">🏦 ${brlPlain(nBi*sessVal(s))} na mesa</span></div></div>
     <div id="jbody">
-    ${top&&resultOf(top)>0?`<div class="hero" data-prof="${esc(top.playerId)}"><div class="hav">${avatar(top.playerId,64)}</div><div class="hk">VENCEDOR DO JOGO</div><div class="hn">${esc(pname(top.playerId))}</div><div class="hv">${brl(resultOf(top))}</div></div>`:""}
+    ${pod.length?`<div class="podium">${pdc(pod[1],2)}${pdc(pod[0],1)}${pdc(pod[2],3)}</div>`:""}
     <div class="rk-h">RESULTADO DA MESA</div>
     ${es.map((e,i)=>{const r=resultOf(e);const w=Math.max(r?3:0,Math.round(Math.abs(r)/mxv*50));
-      return `<div class="rk" data-prof="${esc(e.playerId)}"><span class="n">${i+1}</span>${avatar(e.playerId,32)}<span class="nm">${esc(pname(e.playerId).replace(/ \(.+\)$/,""))}${isGuest(e.playerId)?'<span style="color:var(--muted);font-weight:500"> *</span>':""}</span>
+      return `<div class="rk" data-prof="${esc(e.playerId)}"><span class="n">${i+1}</span>${avatar(e.playerId,32)}<span class="nm">${esc(pname(e.playerId).replace(/ [(].+[)]$/,""))}${isGuest(e.playerId)?'<span style="color:var(--muted);font-weight:500"> *</span>':""}${buyinsOf(e,s)>1?`<span class="rk-bi">×${buyinsOf(e,s)}</span>`:""}</span>
         <span class="dbar"><i class="z"></i>${r>0?`<i class="p" style="width:${w}%;--i:${i}"></i>`:r<0?`<i class="n" style="width:${w}%;--i:${i}"></i>`:`<i class="o"></i>`}</span>
         <span class="v ${cls(r)}">${r>0?"+":r<0?"−":""}${Math.abs(r).toLocaleString("pt-BR",{minimumFractionDigits:r%1?2:0,maximumFractionDigits:2})}</span></div>`}).join("")}
-    <div class="rk-f">soma da mesa: ${brl(sum).replace("R$ ","")}${Math.abs(sum)<0.005?" ✓":""}${es.some(e=>isGuest(e.playerId))?" · * convidado":""}${s.notes?` · 📝 ${esc(s.notes)}`:""}${regText(s)?`<br>${regText(s).toLowerCase()}`:""}</div>
-    <button class="btn gold" data-game="${esc(s.id)}" style="width:100%;margin-top:12px">🃏 Ver a mesa${(s.hands||[]).length?` · ${(s.hands||[]).length} ${(s.hands||[]).length===1?"mão":"mãos"} anotadas`:""}</button>
-    ${S.canWrite&&!s.fixed?`<div class="row" style="margin-top:8px"><button class="btn ghost" data-edit="${esc(s.id)}">Editar jogo</button><button class="btn danger" data-del="${esc(s.id)}">Apagar</button></div>`:""}
+    <div class="rk-f">soma da mesa: ${brl(sum).replace("R$ ","")}${Math.abs(sum)<0.005?" ✓":""}${es.some(e=>isGuest(e.playerId))?" · * convidado":""} · ×N = buy-ins${regText(s)?`<br>${regText(s).toLowerCase()}`:""}</div>
+    ${s.notes?`<div class="jnote">📝 ${esc(s.notes)}</div>`:""}
+    <div class="jact"><button class="btn gold" data-game="${esc(s.id)}">🃏 Ver a mesa${(s.hands||[]).length?` · ${(s.hands||[]).length} ${(s.hands||[]).length===1?"mão":"mãos"}`:""}</button>${S.canWrite&&!s.fixed?`<button class="btn ghost sm" data-edit="${esc(s.id)}">Editar</button><button class="btn danger sm" data-del="${esc(s.id)}">Apagar</button>`:""}</div>
     </div>`;
   const st=$("dstrip"),on=st.querySelector(".on");if(on)st.scrollLeft=on.offsetLeft-st.clientWidth/2+on.offsetWidth/2;
   // deslizar pro lado troca de jogo
@@ -1388,14 +1512,15 @@ function renderSessions(){
   jb.ontouchend=e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;
     if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5){const j=dx<0?Math.max(0,idx-1):Math.min(ses.length-1,idx+1);if(j!==idx){S.selSess=ses[j].id;S.slide=dx<0?"l":"r";renderSessions()}}};
   if(S.slide){jb.classList.add("slide-"+S.slide);S.slide=null}
-  const glRow=x=>{const t=[...(x.entries||[])].sort((a,b)=>resultOf(b)-resultOf(a))[0];const d=dobj(x);const n=(x.entries||[]).length;
-    return `<div class="gl${x.id===s.id?" on":""}" data-sel="${esc(x.id)}">
-      <div class="gl-d"><b>${d?d.getDate():"—"}</b><span>${d?MO[d.getMonth()].slice(0,3):""}</span></div>
-      ${t?avatar(t.playerId,58):""}
-      <div class="gl-t"><div class="gl-n"><em>${t?esc(pname(t.playerId).replace(/ \(.+\)$/,"")):"—"}</em>${t?`<span class="${cls(resultOf(t))}">${(resultOf(t)>0?"+":resultOf(t)<0?"−":"")+Math.abs(resultOf(t)).toLocaleString("pt-BR",{minimumFractionDigits:resultOf(t)%1?2:0,maximumFractionDigits:2})}</span>`:""}</div><div class="gl-s">${n} jogadores na mesa${x.id===ses[0].id?' '+NEWB:""}</div></div>
+  const glRow=x=>{const ex=[...(x.entries||[])].sort((a,b)=>resultOf(b)-resultOf(a));const t=ex[0];const d=dobj(x);const n=ex.length;
+    return `<div class="gl v2${x.id===s.id?" on":""}" data-sel="${esc(x.id)}">
+      <div class="gd"><span>${d?WD[d.getDay()]:""}</span><b>${d?String(d.getDate()).padStart(2,"0"):"—"}</b></div>
+      <div class="gm"><div class="gw">${t?`<span class="gwk">🏆</span><em>${esc(sname(t.playerId))}</em><span class="gwv ${cls(resultOf(t))}">${brl(resultOf(t))}</span>`:"—"}</div>
+        <div class="gs"><span class="stk">${ex.slice(0,6).map(e=>avatar(e.playerId,20)).join("")}</span>${n>6?`<span class="gmore">+${n-6}</span>`:""}<span class="gsx">${n} jogadores · R$ ${sessVal(x)}</span></div></div>
       <span class="gl-c">›</span></div>`};
+  const grp=list=>{let o="",cur=null;list.forEach(x=>{const d=dobj(x);const m=d?MO[d.getMonth()]+" "+d.getFullYear():"sem data";if(m!==cur){cur=m;o+=`<div class="gmon">${m}</div>`}o+=glRow(x)});return o};
   const semL=ses.filter(x=>!isFora(x)),foraL=ses.filter(isFora);
-  $("sessList").innerHTML=semL.map(glRow).join("")+(foraL.length?`<div class="fora-h">Fora da mesa <span>· não contam no ranking</span></div>`+foraL.map(glRow).join(""):"");
+  $("sessList").innerHTML=grp(semL)+(foraL.length?`<div class="fora-h">Fora da mesa <span>· não contam no ranking</span></div>`+foraL.map(glRow).join(""):"");
   document.querySelectorAll("[data-sel]").forEach(r=>r.onclick=()=>{const fromList=r.classList.contains("gl");S.selSess=r.dataset.sel;renderSessions();if(fromList)openGame(r.dataset.sel)});
   document.querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>{closeGame();startEdit(b.dataset.edit)});
   document.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>askDelete(b));
@@ -1678,6 +1803,148 @@ function makeDb(){
   return {doc:docRef,collection:colRef};
 }
 
+/* ---------- mãos premiadas: lidas das observações e mãos anotadas de cada jogo ---------- */
+const PREMIO={quadra:50,sf:100,royal:150},PREMIO_DESDE="2026-12-02";
+/* mãos que a mesa decidiu não premiar (jogo|jogador) */
+const PREMIO_FORA=["b6bt9z3wbtmxcxe9g3|plinio","2w2lx0ykq1mx5o9k4a|bentes"];
+const HAND_N={quadra:"quadra",sf:"straight flush",royal:"royal flush"};
+const ALIAS={andre:["deco"],rodrigo:["diddy"]};
+const ACC=new RegExp("["+String.fromCharCode(768)+"-"+String.fromCharCode(879)+"]","g");
+const normTxt=t=>String(t||"").normalize("NFD").replace(ACC,"").toLowerCase();
+function handEvents(ses){
+  const keys=[...S.players,...guestList()].map(p=>{const n=normTxt(p.name),par=(n.match(/[(]([^)]+)[)]/)||[0,""])[1];
+    return {id:p.id,ks:[...new Set([n.replace(/ *[(].*?[)] */g," ").trim(),par.trim(),...(ALIAS[p.id]||[]),...(/^[a-z]+$/.test(p.id)?[p.id]:[])])].filter(k=>k&&k.length>1)}});
+  const rx=w=>new RegExp("(^|[^a-z0-9])"+w.replace(/[^a-z0-9 ]/g,"")+"($|[^a-z0-9])");
+  const out=[];
+  ses.forEach(s=>{
+    const txt=[s.notes||"",...(s.hands||[]).map(h=>h.text||"")].join(";").split(String.fromCharCode(10)).join(";");
+    normTxt(txt).split(/[,;.]+/).forEach(cl=>{
+      const t=/royal/.test(cl)?"royal":/straight *flush/.test(cl)?"sf":/quadra/.test(cl)?"quadra":null;if(!t)return;
+      const fold=/fold|desist|largou/.test(cl);
+      keys.forEach(k=>{if(k.ks.some(w=>rx(w).test(cl))&&!PREMIO_FORA.includes(s.id+"|"+k.id)&&!/esquec|nao mostr|sem premio/.test(cl)&&!out.some(o=>o.s===s&&o.id===k.id&&o.t===t&&o.fold===fold))out.push({s,id:k.id,t,fold})});
+    });
+  });
+  out.forEach(o=>{const n=(o.s.entries||[]).length;o.antes=(o.s.date||"")<PREMIO_DESDE;o.premio=!o.fold&&!o.antes&&!isFora(o.s)?PREMIO[o.t]*Math.max(0,n-1):0;o.reais=Math.round(o.premio*sessVal(o.s)/sessChips(o.s)*100)/100});
+  return out;
+}
+function renderPremios(){
+  const el=$("premios");if(!el)return;
+  const ev=handEvents(sortedSessions()).filter(o=>!o.fold);
+  if(!ev.length){el.innerHTML=`<div class="empty">Nenhuma mão premiada anotada ainda. É só escrever nas observações do jogo, ex.: "Bentes fez quadra".</div>`;$("premiosLog").innerHTML=`<div class="empty">—</div>`;return}
+  const P={};ev.forEach(o=>{const p=P[o.id]||(P[o.id]={id:o.id,quadra:0,sf:0,royal:0,fold:0,fichas:0,reais:0});if(o.fold)p.fold++;else p[o.t]++;p.fichas+=o.premio;p.reais+=o.reais});
+  const w=p=>p.royal*100+p.sf*10+p.quadra;
+  const rows=Object.values(P).sort((a,b)=>b.reais-a.reais||w(b)-w(a)||b.fold-a.fold||pname(a.id).localeCompare(pname(b.id),"pt-BR"));
+  const z=v=>v?`<b>${v}</b>`:`<span class="muted">–</span>`;
+  el.innerHTML=`<div class="scroll"><table class="pzt"><thead><tr><th></th><th>Quadra</th><th>SF</th><th>Royal</th><th>Prêmio</th></tr></thead><tbody>${rows.map(p=>`<tr data-prof="${esc(p.id)}"><td><span class="pzn">${avatar(p.id,26)}${esc(sname(p.id))}</span></td><td>${z(p.quadra)}</td><td>${z(p.sf)}</td><td>${z(p.royal)}</td><td>${p.reais?`<b class="pos">${brlPlain(p.reais)}</b><div class="muted" style="font-size:10.5px">${p.fichas.toLocaleString("pt-BR")} fichas</div>`:'<span class="muted">–</span>'}</td></tr>`).join("")}</tbody></table></div>
+    <p class="muted" style="font-size:11.5px;margin:10px 0 0">Contado a partir das observações e das mãos anotadas em cada jogo. O prêmio do art. 21 (quadra 50, straight flush 100 e royal flush 150 fichas de cada jogador da mesa) conta a partir de ${fmtDate(PREMIO_DESDE)}. Só entram as mãos que a pessoa ganhou com a combinação.</p>`;
+  $("premiosLog").innerHTML=[...ev].reverse().map(o=>`<div class="pzl"><span class="pzd">${esc(o.s.date?fmtDate(o.s.date).slice(0,5):sessLabel(o.s))}</span>${avatar(o.id,24)}<span class="pzw"><b>${esc(sname(o.id))}</b> ${o.fold?"foldou":"fez"} ${HAND_N[o.t]}</span><span class="${o.premio?"pos":"muted"}" style="font-weight:700;font-size:12.5px;white-space:nowrap">${o.premio?"+"+brlPlain(o.reais):o.fold?"—":o.antes?"antes da regra":"—"}</span></div>`).join("");
+}
+
+function chartScrub(){
+  const c=S.chX,el=$("chart");if(!c||!el)return;const svg=el.querySelector("svg");if(!svg||!$("chInfo"))return;
+  const show=i=>{i=Math.max(0,Math.min(c.n-1,i));S.chIx=i;const gl=$("chG");if(gl){gl.setAttribute("x1",c.x(i));gl.setAttribute("x2",c.x(i))}
+    const s=c.ses[i];const rows=c.series.map(z=>{const e=(s.entries||[]).find(e=>e.playerId===z.p.id);return {id:z.p.id,v:z.pts[i],d:e?resultOf(e):null}}).sort((a,b)=>b.v-a.v);
+    $("chInfo").innerHTML=`<div class="chi-h">${i===0?"Antes da primeira noite":`Depois da noite de ${esc(s.date?fmtDate(s.date):sessLabel(s))}`}</div>${rows.map((r,k)=>`<div class="chi-r${S.hl===r.id?" on":""}"><span class="chi-k">${k+1}º</span>${avatar(r.id,24)}<span class="chi-n">${esc(sname(r.id))}</span><span class="chi-d">${r.d===null?(i?"não jogou":""):`${r.d>0?"▲":r.d<0?"▼":"="} ${brl(r.d).replace("R$ ","")} na noite`}</span><b class="${cls(r.v)}">${brl(r.v)}</b></div>`).join("")}`};
+  const at=ev=>{const b=svg.getBoundingClientRect();const px=(ev.clientX-b.left)*c.W/b.width;return Math.round((px-c.L)/(c.PW/(c.n-1)))};
+  svg.style.touchAction="pan-y";
+  svg.addEventListener("pointerdown",ev=>{if(ev.target.closest("[data-hl]"))return;show(at(ev))});
+  svg.addEventListener("pointermove",ev=>{if(ev.target.closest("[data-hl]"))return;if(ev.buttons||ev.pointerType==="mouse")show(at(ev))});
+  show(S.chIx!=null&&S.chIx<c.n?S.chIx:c.n-1);
+}
+function pixLink(){
+  if(S.pixDone)return;const q=new URLSearchParams(location.search);const to=q.get("pix");if(!to)return;
+  const key=(S.pix||{})[to];if(!key||!S.players.length)return;S.pixDone=1;
+  const de=q.get("de"),v=Number(q.get("v"));
+  $("streakBody").innerHTML=`<div style="display:flex;justify-content:flex-end"><button class="iconbtn light" id="stClose" style="width:36px;height:36px;font-size:16px">✕</button></div>
+  <div style="text-align:center;margin-top:-6px">${avatar(to,84)}<div style="font-size:22px;font-weight:800;margin-top:10px">Pix pra ${esc(sname(to))}</div>${de&&v?`<div class="muted" style="margin-top:4px">${esc(sname(de))} paga <b class="pos">${brl0(v)}</b></div>`:""}
+  <div class="pxbig">${esc(key)}</div><button class="btn gold" id="pxCopy" style="width:100%">📋 Copiar chave Pix</button>${v?`<button class="btn ghost" id="pxCopyV" style="width:100%;margin-top:8px">Copiar valor (${brl0(v)})</button>`:""}
+  <p class="muted" style="font-size:12px;margin:10px 0 0">Depois é só colar no app do banco.</p></div>`;
+  $("streakModal").classList.remove("hidden");document.body.style.overflow="hidden";
+  $("stClose").onclick=()=>{closeStreak();try{history.replaceState(null,"",location.pathname)}catch(e){}};
+  const cp=(b,t,lb)=>b.onclick=async()=>{try{await navigator.clipboard.writeText(t);b.textContent="Copiado ✓";setTimeout(()=>b.textContent=lb,1800)}catch(e){b.textContent="Não deu: segure o texto pra copiar"}};
+  cp($("pxCopy"),key,"📋 Copiar chave Pix");if($("pxCopyV"))cp($("pxCopyV"),v.toFixed(2).replace(".",","),`Copiar valor (${brl0(v)})`);
+}
+/* ---------- prévia da quinta, previsão, rivalidades e conquistas ---------- */
+function rankGap(rows,i){if(i<1)return "";const a=rows[i-1],g=Math.round((a.total-rows[i].total)*100)/100;
+  return g>0?`precisa de mais de ${brlPlain(g)} pra passar ${esc(sname(a.id))}`:`empatado no saldo com ${esc(sname(a.id))}`}
+function renderPrevia(ses){
+  const el=$("previa");if(!el)return;
+  const show=S.forcePrevia||new Date().getDay()===4;
+  if(!show||!ses.length){el.classList.add("hidden");el.innerHTML="";return}
+  const q=qOf(todayISO());const st=computeStats(s=>s.date&&qOf(s.date)===q);
+  const rows=rankSort(st.list.filter(p=>p.n>=MIN_RANK),st.ses);
+  const leader=rows[0]||rankSort(st.list.filter(p=>p.n),st.ses)[0];
+  const P=playerRuns(ses);const hot=[],cold=[];
+  Object.entries(P).forEach(([id,p])=>{const c=p.current;if(!c)return;if(c.t==="w"&&c.len>=2)hot.push([id,c.len]);if(c.t==="l"&&c.len>=3)cold.push([id,c.len])});
+  hot.sort((a,b)=>b[1]-a[1]);cold.sort((a,b)=>b[1]-a[1]);
+  const close=rows.map((p,i)=>i?{i,a:rows[i-1],p,g:rows[i-1].total-p.total}:null).filter(x=>x&&x.g<=60).sort((a,b)=>a.g-b.g).slice(0,4).sort((a,b)=>a.i-b.i);
+  const r=(id,t)=>`<div class="pvr" data-prof="${esc(id)}">${avatar(id,30)}<span class="t">${t}</span></div>`;
+  el.classList.remove("hidden");
+  el.innerHTML=`<h2 style="margin:0">🃏 Hoje tem jogo</h2><div class="muted" style="font-size:12.5px;margin-top:2px">O que está em jogo nesta noite · temporada ${esc(seasonName(q,true))}</div>
+    ${leader?`<div class="pvh">Líder da temporada</div>${r(leader.id,`<b>${esc(sname(leader.id))}</b> com <b class="${cls(leader.total)}">${brl(leader.total)}</b>${rows[1]?` · ${esc(sname(rows[1].id))} está a ${brlPlain(leader.total-rows[1].total)}`:""}`)}`:""}
+    ${close.length?`<div class="pvh">Pode mudar de posição hoje</div>${close.map(x=>r(x.p.id,`<b>${esc(sname(x.p.id))}</b> (${x.i+1}º) ${x.g>0?`passa <b>${esc(sname(x.a.id))}</b> se tirar mais de ${brlPlain(x.g)} em cima dele`:`está empatado no saldo com <b>${esc(sname(x.a.id))}</b>`}`)).join("")}`:""}
+    ${hot.length||cold.length?`<div class="pvh">Em sequência</div>${hot.map(([id,n])=>r(id,`<b>${esc(sname(id))}</b> vem de <b class="pos">${n} vitórias seguidas</b>${n>=3?" 🔥":""}`)).join("")}${cold.map(([id,n])=>r(id,`<b>${esc(sname(id))}</b> vem de <b class="neg">${n} derrotas seguidas</b>: hora de virar`)).join("")}`:""}`;
+}
+function renderRivals(ses){
+  const el=$("rivals");if(!el)return;
+  const M={};
+  ses.forEach(s=>{const es=reg(s);for(let i=0;i<es.length;i++)for(let j=i+1;j<es.length;j++){let a=es[i],b=es[j];if(a.playerId>b.playerId)[a,b]=[b,a];
+    const k=a.playerId+"|"+b.playerId,m=M[k]||(M[k]={a:a.playerId,b:b.playerId,n:0,wa:0,wb:0});const ra=resultOf(a),rb=resultOf(b);m.n++;if(ra>rb)m.wa++;else if(rb>ra)m.wb++}});
+  const ok=id=>S.players.some(p=>p.id===id);
+  const list=Object.values(M).filter(m=>m.n>=3&&ok(m.a)&&ok(m.b)).sort((x,y)=>y.n-x.n||Math.abs(x.wa-x.wb)-Math.abs(y.wa-y.wb)).slice(0,8);
+  if(!list.length){el.innerHTML=`<div class="empty">As rivalidades aparecem quando duas pessoas jogarem juntas 3 noites.</div>`;return}
+  el.innerHTML=list.map(m=>{const[l,r,wl,wr]=m.wa>=m.wb?[m.a,m.b,m.wa,m.wb]:[m.b,m.a,m.wb,m.wa];const e=m.n-m.wa-m.wb;
+    return `<div class="rvr" data-riv="${esc(l)}|${esc(r)}"><span style="display:inline-flex">${avatar(l,34)}</span><span class="rvn">${esc(sname(l))}</span><span class="rvs"><span class="${wl>wr?"pos":""}">${wl}</span><span class="x">×</span><span class="${wl>wr?"neg":""}">${wr}</span></span><span class="rvn r">${esc(sname(r))}</span><span style="display:inline-flex">${avatar(r,34)}</span></div>
+      <div class="rvc" data-riv="${esc(l)}|${esc(r)}">${m.n} noites juntos${e?` · ${e} ${e===1?"empate":"empates"}`:""}${wl===wr?" · tudo igual":""}</div>`}).join("")+
+    `<p class="muted" style="font-size:11.5px;margin:8px 0 0">Duplas que mais jogaram juntas. Em cada noite, ganha quem terminou com o resultado melhor, mesmo que os dois tenham perdido. Toque numa dupla pra ver noite a noite.</p>`;
+  el.querySelectorAll("[data-riv]").forEach(x=>x.onclick=()=>{const[a,b]=x.dataset.riv.split("|");openRival(a,b)});
+}
+function openRival(a,b){
+  const ses=computeStats().ses;const L=[];
+  ses.forEach(s=>{const es=reg(s),ea=es.find(e=>e.playerId===a),eb=es.find(e=>e.playerId===b);if(ea&&eb)L.push({s,ra:resultOf(ea),rb:resultOf(eb)})});
+  const wa=L.filter(x=>x.ra>x.rb).length,wb=L.filter(x=>x.rb>x.ra).length,e=L.length-wa-wb;
+  const ta=L.reduce((t,x)=>t+x.ra,0),tb=L.reduce((t,x)=>t+x.rb,0);
+  const side=id=>`<div class="rvside" data-prof="${esc(id)}">${avatar(id,64)}<div class="rvsn">${esc(sname(id))}</div><div class="muted" style="font-size:11px">ver perfil ›</div></div>`;
+  $("streakBody").innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><h2 style="margin:0">Rivalidade</h2><button class="iconbtn light" id="stClose" style="width:36px;height:36px;font-size:16px">✕</button></div>
+  <div class="rvface">${side(a)}<div class="rvbig"><div><span class="${wa>wb?"pos":wa<wb?"neg":""}">${wa}</span><i>×</i><span class="${wb>wa?"pos":wb<wa?"neg":""}">${wb}</span></div><div class="muted" style="font-size:11.5px;font-weight:600;margin-top:4px">${L.length} noites juntos${e?` · ${e} ${e===1?"empate":"empates"}`:""}</div></div>${side(b)}</div>
+  <div class="h2hsum"><span>${esc(sname(a))} <b class="${cls(ta)}">${brl(ta)}</b></span><span>${esc(sname(b))} <b class="${cls(tb)}">${brl(tb)}</b></span><span>Diferença <b class="${cls(ta-tb)}">${brl(ta-tb)}</b></span></div>
+  <table class="h2ht"><thead><tr><th>Dia</th><th>${esc(sname(a))}</th><th>${esc(sname(b))}</th><th>Levou</th></tr></thead><tbody>${[...L].reverse().map(x=>`<tr><td>${esc(x.s.date?fmtDate(x.s.date).slice(0,5):sessLabel(x.s))}</td><td class="${cls(x.ra)}"><b>${brl(x.ra)}</b></td><td class="${cls(x.rb)}"><b>${brl(x.rb)}</b></td><td><span class="h2hb ${x.ra>x.rb?"pos":x.rb>x.ra?"neg":""}">${x.ra>x.rb?esc(sname(a)):x.rb>x.ra?esc(sname(b)):"empate"}</span></td></tr>`).join("")}</tbody></table>
+  <p class="muted" style="font-size:11.5px;margin:10px 0 0">Em cada noite, leva quem terminou com o resultado melhor, mesmo que os dois tenham perdido.</p>`;
+  $("streakModal").classList.remove("hidden");document.body.style.overflow="hidden";$("stClose").onclick=closeStreak;
+}
+function achievements(id){
+  const ses=computeStats().ses;const mine=ses.filter(s=>(s.entries||[]).some(e=>e.playerId===id));
+  const R=mine.map(s=>{const e=s.entries.find(e=>e.playerId===id);return {s,r:resultOf(e),b:buyinsOf(e,s)}});
+  let cw=0,bw=0;R.forEach(x=>{cw=x.r>0?cw+1:0;bw=Math.max(bw,cw)});
+  const H=handEvents(sortedSessions()).filter(o=>o.id===id&&!o.fold);const has=t=>H.filter(o=>o.t===t).length;
+  const vir=R.filter(x=>x.r>0&&x.b>=3).length;const big=R.length?Math.max(...R.map(x=>x.r)):0;
+  const tops=ses.filter(s=>{const es=reg(s);if(!es.length)return false;const mx=Math.max(...es.map(resultOf));return mx>0&&es.some(e=>e.playerId===id&&resultOf(e)===mx)}).length;
+  const Q={};ses.forEach(s=>{if(s.date)(Q[qOf(s.date)]=Q[qOf(s.date)]||[]).push(s)});
+  let bestQ=0,champ=0;Object.entries(Q).forEach(([k,list])=>{if(list.length<3)return;const all=[];const t={};list.forEach(s=>reg(s).forEach(e=>{all.push([e.playerId,resultOf(e)]);t[e.playerId]=(t[e.playerId]||0)+resultOf(e)}));
+    const mx=Math.max(...all.map(x=>x[1]));if(mx>0&&all.some(x=>x[0]===id&&x[1]===mx))bestQ++;
+    if(todayISO()>seasonEnd(k)){const top=Object.entries(t).sort((a,b)=>b[1]-a[1])[0];if(top&&top[0]===id&&top[1]>0)champ++}});
+  const fullM=Object.entries(Q).filter(([k,l])=>l.length>=3&&todayISO()>seasonEnd(k)&&l.every(s=>(s.entries||[]).some(e=>e.playerId===id))).length;
+  const x=(n,t)=>n>1?`${n} ${t}`:"";
+  return [
+    ["🎯","Primeira vitória","sair no lucro numa noite",R.some(x=>x.r>0),""],
+    ["🔥","3 seguidas","3 noites seguidas no lucro",bw>=3,""],
+    ["☄️","5 seguidas","5 noites seguidas no lucro",bw>=5,""],
+    ["🥇","Rei da noite","ser o maior ganhador de uma noite",tops>0,x(tops,"vezes")],
+    ["🔄","Virada","sair no lucro com 3+ buy-ins",vir>0,x(vir,"vezes")],
+    ["💰","Noite de R$ 100","ganhar R$ 100+ numa noite",big>=100,""],
+    ["🃏","Quadra","fazer uma quadra",has("quadra")>0,x(has("quadra"),"quadras")],
+    ["🌈","Straight flush","fazer um straight flush",has("sf")>0,x(has("sf"),"vezes")],
+    ["👑","Royal flush","fazer um royal flush",has("royal")>0,""],
+    ["⭐","Noite da temporada","maior noite de uma temporada",bestQ>0,x(bestQ,"temporadas")],
+    ["🏆","Campeão","vencer uma temporada",champ>0,x(champ,"vezes")],
+    ["📅","Nunca faltou","jogar todas as noites de uma temporada",fullM>0,x(fullM,"temporadas")],
+    ["🎲","10 noites","jogar 10 noites",R.length>=10,""],
+    ["🎖️","25 noites","jogar 25 noites",R.length>=25,""],
+  ];
+}
+function achHTML(id){const A=achievements(id);const n=A.filter(a=>a[3]).length;
+  return `<h3 class="ph">Conquistas <span class="muted" style="font-size:13px;font-weight:600">${n} de ${A.length}</span></h3><div class="achs">${[...A.filter(a=>a[3]),...A.filter(a=>!a[3])].map(([ic,t,d,on,c])=>`<div class="ach ${on?"on":"off"}"><i>${ic}</i><b>${t}</b><span>${on&&c?c:d}</span></div>`).join("")}</div>`}
+
 /* ---------- perfil do jogador ---------- */
 const fire=p=>p&&p.streak>=3?`<span class="fire" title="${p.streak} noites seguidas no lucro">🔥${p.streak}</span>`:"";
 function openProfile(id){if(!$("streakModal").classList.contains("hidden"))closeStreak();S.profile=id;renderProfile();$("profile").classList.remove("hidden");document.body.style.overflow="hidden";$("profile").scrollTop=0}
@@ -1734,10 +2001,10 @@ function renderProfile(){
     </div>`).join("");
   const tile=(k,v,s)=>`<div class="tile"><div class="k">${k}</div><div class="v">${v}</div>${s?`<div class="s">${s}</div>`:""}</div>`;
   $("profBody").innerHTML=`
-    <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px"><span class="pf-av${PHOTOS[id]?" zoom":""}" ${PHOTOS[id]?`data-full="${esc(id)}"`:""}>${avatar(id,92)}</span>
-      <div><div style="font-family:'DM Serif Display',serif;font-size:28px;line-height:1.1">${esc(pname(id))} ${fire({streak:cw})}</div>
-      <div class="muted" style="margin-top:4px">${guest?"Convidado":pos?`${pos}º no ranking geral`:`fora do ranking · ${n} de ${MIN_RANK} jogos`}</div>
-      <div class="${cls(total)}" style="font-size:24px;font-weight:800;margin-top:4px">${brl(total)}</div></div></div>
+    <div class="pfh"><span class="pf-av${PHOTOS[id]?" zoom":""}" ${PHOTOS[id]?`data-full="${esc(id)}"`:""}>${avatar(id,108)}</span>
+      <div class="pfn">${esc(pname(id))} ${fire({streak:cw})}</div>
+      <div class="pfr">${guest?"Convidado":pos?`${pos}º no ranking geral`:`fora do ranking · ${n} de ${MIN_RANK} jogos`}</div>
+      <div class="pfv ${cls(total)}">${brl(total)}</div></div>
     <div class="tiles">
       ${tile("Jogos",n,`<b class="pos">${wins}V</b> · <b class="neg">${losses}D</b>${n-wins-losses?` · ${n-wins-losses}E`:""}`)}
       ${tile("% no lucro",Math.round(wins/n*100)+"%",`média ${brl(total/n)} por noite`)}
@@ -1747,10 +2014,11 @@ function renderProfile(){
       ${tile("Melhor noite",`<span class="${cls(res[bi])}">${brl(res[bi])}</span>`,esc(sessLabel(mine[bi].s)))}
       ${tile("Pior noite",`<span class="${cls(res[wi])}">${brl(res[wi])}</span>`,esc(sessLabel(mine[wi].s)))}
     </div>
+    ${guest?"":achHTML(id)}
     <h3 class="ph">Noite a noite</h3>
     <svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block">${g}</svg>
     <p class="muted" style="margin:4px 0 0;font-size:12px">Barras = resultado de cada noite · linha = saldo acumulado.</p>
-    ${h2hRows?`<h3 class="ph">Contra cada um</h3><p class="muted" style="margin:-4px 0 8px;font-size:12px">Nas noites em que jogaram juntos, quantas vezes ${esc(pname(id))} terminou na frente (verde) ou atrás (vermelho). Noites em que os dois perderam aparecem na lista, mas não contam.</p>${h2hRows}`:""}
+    ${h2hRows?`<h3 class="ph">Contra cada um</h3><p class="muted" style="margin:-4px 0 8px;font-size:12px">Nas noites em que jogaram juntos, quantas vezes ${esc(pname(id))} terminou na frente (verde) ou atrás (vermelho). Noites em que os dois perderam também contam: fica na frente quem perdeu menos.</p>${h2hRows}`:""}
     <h3 class="ph">Histórico</h3>
     <table><tbody>${[...mine].reverse().map(({s,e})=>`<tr><td>${esc(sessLabel(s))}<div class="muted" style="font-size:11px">buy-in ${brlPlain(sessVal(s))}</div></td><td class="${cls(resultOf(e))}"><b>${brl(resultOf(e))}</b></td></tr>`).join("")}</tbody></table>`;
 }
@@ -1784,13 +2052,44 @@ function waText(s){
   const chron=semSessions(),gi=chron.findIndex(x=>x.id===s.id);
   const es=[...(s.entries||[])].sort((a,b)=>resultOf(b)-resultOf(a));
   const sg=v=>(v>0?"+":v<0?"−":"")+brl0(Math.abs(v));
+  const med=["🥇","🥈","🥉"],NL=String.fromCharCode(10),SITE="https://poker-semanal.netlify.app/",LINE="━━━━━━━━━━━━━━";
+  const d=s.date?new Date(s.date+"T12:00:00"):null;
+  const dt=d?d.toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long"}):sessLabel(s);
+  const nBi=es.reduce((t,e)=>t+buyinsOf(e,s),0);
+  const L=[];
+  L.push(`♠️♥️ *POKER SEMANAL* ♦️♣️`,`📅 ${dt.charAt(0).toUpperCase()+dt.slice(1)}`,`👥 ${es.length} jogadores · 🪙 ${nBi} buy-ins de ${brl0(sessVal(s))} · 💰 ${brl0(nBi*sessVal(s))} na mesa`,LINE);
+  if(es[0]&&resultOf(es[0])>0)L.push(`👑 *${sname(es[0].playerId)}* foi o grande vencedor: *${sg(resultOf(es[0]))}*`,"");
+  L.push(`📋 *RESULTADO*`);
+  es.forEach((e,i)=>{const r=resultOf(e),b=buyinsOf(e,s);L.push(`${r>0&&med[i]?med[i]:r>0?"🟢":r<0?"🔴":"⚪"} ${sname(e.playerId)}${isGuest(e.playerId)?"*":""} · *${sg(r)}*${b>1?` _(${b} buy-ins)_`:""}`)});
+  const st=settle(s.entries||[]),paid=s.paid||{};
+  const plink=()=>{};
+  if(st.length){
+    L.push(LINE,`💸 *ACERTO*`);
+    const by={};st.forEach(x=>(by[x.from]=by[x.from]||[]).push(x));
+    Object.entries(by).forEach(([from,list])=>{const tot=list.reduce((t,x)=>t+x.v,0),all=list.every(x=>paid[x.from+">"+x.to]);
+      if(list.length===1){const x=list[0];L.push(`${all?"✅":"⬜"} *${sname(from)}* → ${sname(x.to)}: *${brl0(x.v)}*`);plink(x)}
+      else{L.push(`${all?"✅":"⬜"} *${sname(from)}* paga ${brl0(tot)}:`);list.forEach(x=>{L.push(`      ↳ ${brl0(x.v)} pro ${sname(x.to)}${paid[x.from+">"+x.to]?" ✅":""}`);plink(x)})}});
+  }
+  if(gi===chron.length-1&&chron.length>1){
+    const tot=arr=>{const m={},c={};arr.forEach(x=>reg(x).forEach(e=>{m[e.playerId]=(m[e.playerId]||0)+resultOf(e);c[e.playerId]=(c[e.playerId]||0)+1}));return Object.entries(m).filter(([id])=>c[id]>=MIN_RANK).sort((a,b)=>b[1]-a[1])};
+    const now=tot(chron),before=tot(chron.slice(0,-1));const pb={};before.forEach(([id],i)=>pb[id]=i+1);
+    if(now.length){L.push(LINE,`📊 *RANKING GERAL*`);now.slice(0,5).forEach(([id,v],i)=>{const dd=pb[id]?pb[id]-(i+1):null;L.push(`${i===0?"👑":`${i+1}º`} ${sname(id)} · ${sg(v)}${dd>0?` ⬆️${dd}`:dd<0?` ⬇️${-dd}`:""}`)})}
+  }
+  if((s.hands||[]).length)L.push("",`🎴 *MÃOS DA NOITE*`,...s.hands.map(h=>`• ${h.text}`));
+  L.push(LINE,`🔗 ${SITE}`);
+  return L.join(NL);
+}
+function waTextOld(s){
+  const chron=semSessions(),gi=chron.findIndex(x=>x.id===s.id);
+  const es=[...(s.entries||[])].sort((a,b)=>resultOf(b)-resultOf(a));
+  const sg=v=>(v>0?"+":v<0?"−":"")+brl0(Math.abs(v));
   const med=["🥇","🥈","🥉"];
   const d=s.date?new Date(s.date+"T12:00:00"):null;
   const dt=d?d.toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long"}):sessLabel(s);
   let t=`♠♥♦♣ *POKER SEMANAL*\n_${dt.charAt(0).toUpperCase()+dt.slice(1)}_ · buy-in ${brl0(sessVal(s))}\n\n`;
   if(es[0]&&resultOf(es[0])>0)t+=`👑 *${pname(es[0].playerId)}* levou ${sg(resultOf(es[0]))}\n\n`;
   t+=`*Resultado da mesa*\n`+es.map((e,i)=>`${resultOf(e)>0&&med[i]?med[i]:resultOf(e)<0?"🔻":"▪️"} ${pname(e.playerId)}${isGuest(e.playerId)?"*":""}: ${sg(resultOf(e))}`).join("\n");
-  const st=settle(s.entries||[]);if(st.length)t+=`\n\n💸 *Acerto*\n`+st.map(x=>{const pk=(S.pix||{})[x.to];const ok=(s.paid||{})[x.from+">"+x.to];return `${ok?"✅":"⬜"} ${sname(x.from)} → ${sname(x.to)}: ${brl0(x.v)}${pk&&!ok?`\n     Pix: ${pk}`:""}`}).join("\n");
+  const st=settle(s.entries||[]);if(st.length)t+=`\n\n💸 *Acerto*\n`+st.map(x=>{const pk=(S.pix||{})[x.to];const ok=(s.paid||{})[x.from+">"+x.to];return `${ok?"✅":"⬜"} ${sname(x.from)} → ${sname(x.to)}: ${brl0(x.v)}`}).join("\n");{const rc=[...new Set(st.filter(x=>!(s.paid||{})[x.from+">"+x.to]).map(x=>x.to))].filter(id=>(S.pix||{})[id]);if(rc.length)t+=`\n\n🔑 *Chaves Pix* (copie a linha da chave)`+rc.map(id=>`\n\n${sname(id)}:\n${S.pix[id]}${location.hostname.endsWith("netlify.app")?`\n📋 copiar: ${location.origin}${location.pathname}?pix=${encodeURIComponent(id)}`:""}`).join("")}
   if(gi===chron.length-1&&chron.length>1){ // ranking só faz sentido no último jogo
     const tot=(arr)=>{const m={},c={};arr.forEach(x=>reg(x).forEach(e=>{m[e.playerId]=(m[e.playerId]||0)+resultOf(e);c[e.playerId]=(c[e.playerId]||0)+1}));return Object.entries(m).filter(([id])=>c[id]>=MIN_RANK).sort((a,b)=>b[1]-a[1])};
     const now=tot(chron),before=tot(chron.slice(0,-1));const pb={};before.forEach(([id],i)=>pb[id]=i+1);
@@ -1800,10 +2099,16 @@ function waText(s){
   if(location.protocol.startsWith("http"))t+=`\n\n${location.origin}${location.pathname}`;
   return t;
 }
+function pixShareHTML(s){
+  const st=settle(s.entries||[]),paid=s.paid||{};
+  const rc=[...new Set(st.filter(x=>!paid[x.from+">"+x.to]).map(x=>x.to))].filter(id=>(S.pix||{})[id]);
+  if(!rc.length)return "";
+  return `<div class="pxsh"><div class="hands-h">🔑 Chaves Pix pro grupo</div><div class="muted" style="font-size:12px;margin:2px 0 8px">Copie e mande cada chave como uma mensagem separada no grupo. Aí é só segurar a mensagem e copiar.</div>${rc.map(id=>`<div class="pxs-r">${avatar(id,30)}<div class="pxs-t"><b>${esc(sname(id))}</b><span>${esc(S.pix[id])}</span></div><button class="btn ghost pxs-c" data-pxc="${esc(S.pix[id])}">Copiar</button></div>`).join("")}</div>`;
+}
 function shareHTML(s){
   const t=waText(s);
   return `<div class="share"><a class="btn wa" href="https://wa.me/?text=${encodeURIComponent(t)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4.1 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>Mandar no grupo</a>
-    <button class="btn ghost" id="waCopy">Copiar texto</button></div><p class="muted" id="waMsg" style="font-size:12px;margin:6px 0 0;text-align:center"></p>`;
+    <button class="btn ghost" id="waCopy">Copiar texto</button></div><p class="muted" id="waMsg" style="font-size:12px;margin:6px 0 0;text-align:center"></p>${pixShareHTML(s)}`;
 }
 /* ---------- galeria ---------- */
 const PH={cache:{}};
@@ -1881,7 +2186,8 @@ function renderGame(){
   document.querySelectorAll("#gameBody [data-copy]").forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent="copiado ✓";setTimeout(()=>b.textContent="copiar",1600)}catch(e){b.textContent="não deu"}});
   renderGallery(s.id);
   if($("galIn"))$("galIn").onchange=e=>{if(e.target.files.length)addPhotos(s.id,e.target.files)};
-  $("waCopy").onclick=async()=>{try{await navigator.clipboard.writeText(waText(s));$("waMsg").textContent="Copiado ✓ é só colar no grupo"}catch(e){$("waMsg").textContent="Não consegui copiar aqui; use o botão do WhatsApp."}};
+  $("waCopy").onclick=async()=>{try{await navigator.clipboard.writeText(waText(s));$("waMsg").textContent="Copiado ✓ é só colar no grupo"}catch(e){$("waMsg").textContent="Não consegui copiar aqui."}};
+  document.querySelectorAll("[data-pxc]").forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.pxc);b.textContent="Copiado ✓";setTimeout(()=>b.textContent="Copiar",1600)}catch(e){b.textContent="Não deu"}});
   const go=(x,dir)=>{if(!x)return;S.game=x.id;S.selSess=x.id;S.gslide=dir;renderGame();renderSessions();animTable()};
   $("gmPrev").onclick=()=>go(prevS,"r");$("gmNext").onclick=()=>go(nextS,"l");
   const sw=$("gmSwipe");let x0=null,y0=null,dx=0;
