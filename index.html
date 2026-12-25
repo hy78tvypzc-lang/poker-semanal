@@ -1358,7 +1358,6 @@ header .brand .sw:not(.g) .nl{background:linear-gradient(180deg,#5a1a2a,#2a141a)
 
   <section id="tab-campeoes" class="hidden">
     <div class="card pvc hidden" id="seasonEnd"></div>
-    <div class="card hidden" id="ligaCard"></div>
     <div class="card"><h2>Hall dos campeões</h2><div id="champs"></div></div>
   </section>
   <section id="tab-tabela" class="hidden">
@@ -1699,7 +1698,7 @@ function render(){
   if(ses.length)hideSplash();
   if(!S._cu&&ses.length&&!$("splash")){clearTimeout(S._cuT);S._cuT=setTimeout(()=>{S._cu=1;countMoney($("tab-ranking"))},400)}
   const sf=seasonFilter();const rk=sf?computeStats(sf):{list,ses};
-  renderTiles(list,ses);renderSeasons(ses);renderRank(rk.list,rk.ses);renderRecords(ses);renderPremios();renderRivals(ses);renderPrevia(ses);if(window.renderRetro)renderRetro();renderSeasonEnd();renderLiga();renderChamps();pixLink();renderChart(list,ses);renderStRes();renderFreq(list,ses);renderHist(list,ses);renderSessions();renderPlayers();renderEntries();
+  renderTiles(list,ses);renderSeasons(ses);renderRank(rk.list,rk.ses);renderRecords(ses);renderPremios();renderRivals(ses);renderPrevia(ses);if(window.renderRetro)renderRetro();renderSeasonEnd();renderChamps();pixLink();renderChart(list,ses);renderStRes();renderFreq(list,ses);renderHist(list,ses);renderSessions();renderPlayers();renderEntries();
   if(!S._firstAnim&&S.sessions.length&&S.players.length){S._firstAnim=1;setTimeout(checkRecordOnLoad,2600);setTimeout(()=>{stagger("#rankTable .prow");moveInk()},30)}
   if(S.profile)renderProfile();
   if(S.game)renderGame();
@@ -2529,40 +2528,6 @@ function renderSeasonEnd(){
       ${R.mb?tile("Mais buy-ins",esc(sname(R.mb[0])),`${R.mb[1]} buy-ins`,R.mb[0]):""}
       ${R.mp?tile("Mais presente",esc(sname(R.mp[0])),`${R.mp[1]} de ${R.sub.length} noites`,R.mp[0]):""}
     </div>`;
-}
-/* ---------- liga por pontos (em teste) ---------- */
-const LIGA={pts:[10,7,5,3],melhores:10,vagas:4,fichas:[1000,800,650,500]};
-function ligaTabela(k){
-  const sub=seasonResult(k).sub,P={};
-  sub.forEach(s=>{const es=reg(s).map(e=>({id:e.playerId,r:resultOf(e)}));
-    es.forEach(e=>{const pos=es.filter(x=>x.r>e.r+1e-9).length,g=e.r>0&&pos<LIGA.pts.length?LIGA.pts[pos]:0;
-      const p=P[e.id]||(P[e.id]={id:e.id,n:0,m:0,ouro:0,j:[]});p.n++;p.m+=e.r;if(g===LIGA.pts[0])p.ouro++;p.j.push({s,pos,r:e.r,p:g+1})})});
-  const L=Object.values(P);
-  L.forEach(p=>{const o=[...p.j].sort((a,b)=>b.p-a.p);o.forEach((x,i)=>x.vale=i<LIGA.melhores);p.pts=o.slice(0,LIGA.melhores).reduce((t,x)=>t+x.p,0)});
-  L.sort((a,b)=>b.pts-a.pts||b.ouro-a.ouro||b.m-a.m);
-  return {sub,rows:L.filter(p=>p.n>=MIN_RANK),fora:L.filter(p=>p.n<MIN_RANK)};
-}
-function renderLiga(){
-  const el=$("ligaCard");if(!el)return;
-  const cur=qOf(todayISO()),ks=[...new Set(sortedSessions().filter(s=>s.date&&!isFora(s)).map(s=>qOf(s.date)))].filter(k=>k>=FIRST_SEASON&&k<=cur).sort();
-  const k=ks[ks.length-1],R=k?ligaTabela(k):null;
-  if(!R||!R.rows.length){el.classList.add("hidden");return}
-  const F=S.ligaF||"v",top=R.rows.slice(0,LIGA.vagas),fim=F!=="s",f=n=>n.toLocaleString("pt-BR");
-  const row=(p,i)=>`<div class="lg-r${fim&&i<LIGA.vagas?" top":""}${S.ligaP===p.id?" open":""}" data-lg="${esc(p.id)}"><b class="lg-p">${i+1}º</b>${avatar(p.id,36)}<div class="lg-n"><b>${esc(sname(p.id))}</b><span>${p.n} noites · <em class="${cls(p.m)}">${brl(p.m)}</em></span></div><b class="lg-t">${p.pts}<i>pts</i></b></div>
-    ${S.ligaP===p.id?`<div class="lg-d">${p.j.map(x=>`<span class="${x.vale?"":"nao"}"><i>${esc(fmtDate(x.s.date).slice(0,5))}</i><b>+${x.p}</b><em>${x.r>0?`${x.pos+1}º`:"perdeu"}</em></span>`).join("")}${p.n>LIGA.melhores?`<p>As riscadas não contam: só valem as ${LIGA.melhores} melhores.</p>`:""}</div>`:""}`;
-  const c=top[0];
-  const final=!fim?`<div class="lg-f"><div class="lg-fk">Campeão pelos pontos</div><div class="lg-one">${avatar(c.id,52)}<div><b>${esc(sname(c.id))}</b><span>${c.pts} pontos em ${c.n} noites</span></div></div></div>`
-    :`<div class="lg-f"><div class="lg-fk">A final seria assim</div><div class="lg-g">${top.map((p,i)=>`<div>${avatar(p.id,46)}<b>${esc(sname(p.id))}</b><span>${f(F==="v"?LIGA.fichas[i]:LIGA.fichas[0])}<i>fichas</i></span></div>`).join("")}</div><p>Sem recompra: quebrou, está fora. Quem ficar com tudo é o campeão.</p></div>`;
-  const op=(v,t)=>`<button type="button" data-lf="${v}" class="${F===v?"on":""}">${t}</button>`;
-  el.classList.remove("hidden");
-  el.innerHTML=`<h2>Liga por pontos</h2><div class="lg-av"><b>Em teste</b> Simulação de ${esc(seasonName(k,true))} com os jogos de verdade. Não muda o campeão desta temporada.</div>
-    <div class="lg-k">${LIGA.pts.map((n,i)=>`<span><b>${n}</b>${i+1}º</span>`).join("")}<span><b>+1</b>jogou</span></div>
-    <p class="muted" style="margin:0 0 6px;font-size:12.5px">Só ganha ponto de posição quem saiu no lucro. Contam as ${LIGA.melhores} melhores noites. Toque em alguém pra ver a conta.</p>
-    ${R.rows.map((p,i)=>row(p,i)+(fim&&i===LIGA.vagas-1&&R.rows.length>LIGA.vagas?`<div class="lg-c"><span>os ${LIGA.vagas} primeiros vão pra final</span></div>`:"")).join("")}
-    ${R.fora.length?`<p class="muted" style="margin:10px 0 0;font-size:12px">Menos de ${MIN_RANK} jogos: ${R.fora.map(p=>esc(sname(p.id))).join(", ")}.</p>`:""}
-    <div class="lg-h">Como sai o campeão</div><div class="seg light lg-s">${op("v","Com vantagem")}${op("i","Final igual")}${op("s","Sem final")}</div>${final}`;
-  el.querySelectorAll("[data-lf]").forEach(b=>b.onclick=()=>{S.ligaF=b.dataset.lf;renderLiga()});
-  el.querySelectorAll("[data-lg]").forEach(b=>b.onclick=()=>{S.ligaP=S.ligaP===b.dataset.lg?null:b.dataset.lg;renderLiga()});
 }
 function renderChamps(){
   const el=$("champs");if(!el)return;
