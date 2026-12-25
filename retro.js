@@ -141,6 +141,7 @@ function telas(k,id){
 
 /* ---------- a tela cheia: toque passa, segurar pausa, arrastar pra baixo fecha ---------- */
 const box=document.createElement("div");box.id="retro";box.className="hidden";box.setAttribute("role","dialog");box.setAttribute("aria-modal","true");box.setAttribute("aria-label","Retrospectiva");document.body.appendChild(box);
+if(/netlify\.app$/.test(location.hostname))document.documentElement.classList.add("netlify");
 let at=null;const calmo=()=>matchMedia("(prefers-reduced-motion:reduce)").matches;
 function abre(k,id){const s=telas(k,id);if(!s.length)return;visto.add(k+"|"+id);try{localStorage.setItem("retro_visto",JSON.stringify([...visto]))}catch(e){}at={k,id,s,i:0};box.classList.remove("hidden");document.body.style.overflow="hidden";passa(0)}
 function fecha(){if(!at)return;at=null;box.classList.add("hidden");box.innerHTML="";document.body.style.overflow="";renderFila()}
